@@ -1,0 +1,56 @@
+[
+  {
+    "id": "QkI6UpNN2tJe",
+    "time": 1796405128,
+    "expires": 1796448328,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: IntelligentParsnip8740\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/984760094404494/\n\nPost Text:\nHello all I am looking for a shipping company that offers dropshipping from China to US at a good price. \n\nComment if you can",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "7fOcsf22Z4",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/984760094404494/"
+      },
+      {
+        "id": "AsC3TNF8sz",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: IntelligentParsnip8740\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/984760094404494/\n\nPost Text:\nHello all I am looking for a shipping company that offers dropshipping from China to US at a good price. \n\nComment if you can"
+      }
+    ]
+  },
+  {
+    "id": "URJSt5djPXnc",
+    "time": 1796442798,
+    "expires": 1796485998,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: IntelligentParsnip8740\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/985163281030842/\n\nPost Text:\nHello I am looking for this acrylic soda cup. Need the best price with custom printed logo. Need the price for 2000/ 5000/ 10 000/ 20 000/ 30 000 units.\nThen I will decide the quantity I want",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "MRdqEguQ5B",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/985163281030842/"
+      },
+      {
+        "id": "Sw3SPySnRR",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: IntelligentParsnip8740\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/985163281030842/\n\nPost Text:\nHello I am looking for this acrylic soda cup. Need the best price with custom printed logo. Need the price for 2000/ 5000/ 10 000/ 20 000/ 30 000 units.\nThen I will decide the quantity I want"
+      }
+    ],
+    "attachment": {
+      "name": "939601818_29209545485362966_402364579467397149_n.jpg",
+      "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939601818_29209545485362966_402364579467397149_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=tgkhRt_HX-wQ7kNvwHoyAUb&_nc_oc=Adp0k5Aqso-ONg9sXNrkSAGzD2-DOnLNwfUte7iqWRP1tCTiXfW2kTdYvOaJ_pdg5LA&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=f_9HMgPsntbX2cOeenhZYw&_nc_ss=703ba&oh=00_AQXONiJLEhTTaYMfIJm_8Iyoz1CSCfwIWVzWOfGC1SSGUw&oe=6B1969FC"
+    }
+  }
+]
