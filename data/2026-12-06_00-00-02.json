@@ -1,0 +1,110 @@
+[
+  {
+    "id": "P4mBKPHvAAfx",
+    "time": 1796450966,
+    "expires": 1796494166,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Shipping Agents\nPosted By: Davide Rossitto\nPoster URL: https://m.facebook.com/profile.php?id=100091808139105\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/356642721512782/permalink/2557675288076170/\n\nPost Text:\nI’m looking for a supplier who can provide me this items\n\nAdditional Images: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933165019_1096316366771958_6767811433183005430_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=flkj789HrJkQ7kNvwECmhfn&_nc_oc=AdrU4PeKF4GWZRDRRe-dND8DTasdPnXW0y-WChMHMWZ91qfsbk0N3c36MPfenbw-bvI&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=RKN2FYfpcqTbhB-T3J6VuA&_nc_ss=703ba&oh=00_AQVVv2xrXd4vCvY6MOPziHKBv_Ur_1q0XFY7RYAXeW9rLQ&oe=6B196753, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932639017_1096316086771986_8004753882684767915_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=PfB4IdscNHgQ7kNvwH36aZK&_nc_oc=Adpd_9NGAXs5wtUV7Zih61S3oEK9pUrxzQl0iIz6f3zJaCcR4ir8NWiJxgDDEgxmxds&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=RKN2FYfpcqTbhB-T3J6VuA&_nc_ss=703ba&oh=00_AQXRXfSr2bdqQYTLSWnsE7c6LbF549afOK8owBfAAyOXqA&oe=6B1970E4, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933165717_1096316383438623_8148618334383735639_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=C93-poSBlvMQ7kNvwEWZwaO&_nc_oc=AdoG3l79ZQaGLz_imgXmOaoo6bRZ3xhMrJAnbo7rjGhJf3vt0tiMn6cz4heoY-w_TCY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=RKN2FYfpcqTbhB-T3J6VuA&_nc_ss=703ba&oh=00_AQVRX-1GryKBxdlLUiGBlQAaIi-_iYwlshkZjquXw7aLlg&oe=6B196CA5",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "kL6v3oTIXN",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/356642721512782/permalink/2557675288076170/"
+      },
+      {
+        "id": "SrordrojEk",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Shipping Agents\nGroup URL: https://www.facebook.com/groups/356642721512782\nPoster Name: Davide Rossitto\nPost URL: https://m.facebook.com/groups/356642721512782/permalink/2557675288076170/\n\nPost Text:\nI?m looking for a supplier who can provide me this items"
+      }
+    ],
+    "attachment": {
+      "name": "933165019_1096316366771958_6767811433183005430_n.jpg",
+      "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933165019_1096316366771958_6767811433183005430_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=flkj789HrJkQ7kNvwECmhfn&_nc_oc=AdrU4PeKF4GWZRDRRe-dND8DTasdPnXW0y-WChMHMWZ91qfsbk0N3c36MPfenbw-bvI&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=RKN2FYfpcqTbhB-T3J6VuA&_nc_ss=703ba&oh=00_AQVVv2xrXd4vCvY6MOPziHKBv_Ur_1q0XFY7RYAXeW9rLQ&oe=6B196753"
+    }
+  },
+  {
+    "id": "qg8R1fDphRp2",
+    "time": 1796465484,
+    "expires": 1796508684,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: Anonymous participant\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/985433384337165/\n\nPost Text:\nLooking for dropshipping agent , fashion store UK please contact me on wtsp : +66627988687",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "uSgPZETK4C",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/985433384337165/"
+      },
+      {
+        "id": "ZOvJw7Y736",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: Anonymous participant\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/985433384337165/\n\nPost Text:\nLooking for dropshipping agent , fashion store UK please contact me on wtsp : +66627988687"
+      }
+    ]
+  },
+  {
+    "id": "pNBx8Sj5oPOH",
+    "time": 1796477839,
+    "expires": 1796521039,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: CourteousLobster6200\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/985600660987104/\n\nPost Text:\nI am looking for an agent to help me to do orders on Taobao / JD / other websites, in order to deliver to someone in mainland China. Maybe help to deliver food or flowers as well.\n\nPlease add your contact as a reply, and details of the fees.\n\nI am an individual and I want to do gifts to a friend in China every now and then. So those orders are not big amounts.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "8qi3wGA9L3",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/985600660987104/"
+      },
+      {
+        "id": "GRq8uDzJnR",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: CourteousLobster6200\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/985600660987104/\n\nPost Text:\nI am looking for an agent to help me to do orders on Taobao / JD / other websites, in order to deliver to someone in mainland China. Maybe help to deliver food or flowers as well.\n\nPlease add your contact as a reply, and details of the fees.\n\nI am an individual and I want to do gifts to a friend in China every now and then. So those orders are not big amounts."
+      }
+    ]
+  },
+  {
+    "id": "BxVwfF13xdw7",
+    "time": 1796480129,
+    "expires": 1796523329,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: Sourcing Agents\nPosted By: Shuvo Roy\nPoster URL: https://m.facebook.com/shuvo.roy.834793/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/sourcingagent/permalink/2989918414724119/\n\nPost Text:\nSourcing 120 pcs of product shown in photo from China\nপণ্য ক্রয়ের জন্য সরবরাহকারী খুঁজছি।\n\nআমি ছবিতে প্রদর্শিত পণ্যটি বাল্ক পরিমাণে ক্রয় করতে আগ্রহী। বর্তমানে আমার ১২০ পিসের প্রয়োজন রয়েছে।\n\nচীনের যেসব প্রস্তুতকারক, পাইকারি বিক্রেতা অথবা সরবরাহকারীর কাছে এই পণ্যটি রয়েছে, তাদের কাছ থেকে মূল্য প্রস্তাব (Quotation) আহ্বান করছি।\n\nঅনুগ্রহ করে নিম্নলিখিত তথ্যসহ ইনবক্সে যোগাযোগ করবেন:\n\n- প্রতি পিসের মূল্য\n\n- ১২০ পিসের জন্য সর্বনিম্ন পাইকারি মূল্য\n\n- পণ্যের বর্তমান স্টক ও প্রাপ্যতা\n\n- পণ্যের বিস্তারিত বিবরণ ও বাস্তব ছবি\n\nযারা সরাসরি সরবরাহ করতে পারবেন, অনুগ্রহ করে ইনবক্সে যোগাযোগ করুন। উপযুক্ত মূল্য ও মান নিশ্চিত হলে দ্রুত ক্রয় সম্পন্ন করতে আগ্রহী।\n\nধন্যবাদ।\n\nAdditional Images: https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935793873_1139741648906092_5614224297831992826_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=fLe67IQxSToQ7kNvwH-WOTN&_nc_oc=AdoStqT2-oPun43Hh7g8mRB7NKHIpPWx3R8R8Gy-G52l5sNnfVyPLQJPYkPJBw_SKOM&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=JQv0mU9fapTnbblZW4suWw&_nc_ss=703ba&oh=00_AQVTxfJ0nnAHlMv5wCF0UJxShYuHhhTXeAJ3k9orticDKQ&oe=6B19E63B, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/944232536_1139741708906086_5688765399995030048_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=EdMFBP3OyzUQ7kNvwH86VuR&_nc_oc=AdrwunFC81-0cR4RNoi-FSAPahMJ3XHy_aMc7BZyDiT4sx6hfGr9oWar5M1xmrbmT7A&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=JQv0mU9fapTnbblZW4suWw&_nc_ss=703ba&oh=00_AQVKM2qkaz4qwA0nGIgMDIocCxsdu2Qx-NZgdBBNmY2J4w&oe=6B19F9D8, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934327147_1139741758906081_348367803627099233_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=cj-_kWF9CrIQ7kNvwG42XDW&_nc_oc=AdrdtTgZdnJq72IAgc-tsMKMHCHgcZrdIcEp2gSqxcaMni5a02_UjXZ1SAJbkPD0bkY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=JQv0mU9fapTnbblZW4suWw&_nc_ss=703ba&oh=00_AQUqRsGoo9JFE51Jzbvg3CzZ5E1ZVp5GBngPX5hq5sNJgQ&oe=6B19D90F",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "jARu6vTCHx",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/sourcingagent/permalink/2989918414724119/"
+      },
+      {
+        "id": "qXnJt8ImOA",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: Sourcing Agents\nGroup URL: https://www.facebook.com/groups/1552280151821293\nPoster Name: Shuvo Roy\nPost URL: https://m.facebook.com/groups/sourcingagent/permalink/2989918414724119/\n\nPost Text:\nSourcing 120 pcs of product shown in photo from China\n???? ?????? ???? ?????????? ???????\n\n??? ????? ????????? ?????? ????? ??????? ???? ???? ??????? ???????? ???? ??? ????? ??????? ??????\n\n????? ???? ????????????, ??????? ???????? ???? ??????????? ???? ?? ?????? ?????, ????? ??? ???? ????? ???????? (Quotation) ?????? ?????\n\n??????? ??? ?????????? ?????? ??????? ??????? ?????:\n\n- ????? ????? ?????\n\n- ??? ????? ???? ????????? ??????? ?????\n\n- ?????? ??????? ???? ? ?????????\n\n- ?????? ????????? ????? ? ?????? ???\n\n???? ?????? ?????? ???? ??????, ??????? ??? ??????? ??????? ????? ??????? ????? ? ??? ??????? ??? ????? ???? ??????? ???? ???????\n\n????????"
+      }
+    ],
+    "attachment": {
+      "name": "935793873_1139741648906092_5614224297831992826_n.jpg",
+      "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935793873_1139741648906092_5614224297831992826_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=fLe67IQxSToQ7kNvwH-WOTN&_nc_oc=AdoStqT2-oPun43Hh7g8mRB7NKHIpPWx3R8R8Gy-G52l5sNnfVyPLQJPYkPJBw_SKOM&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=JQv0mU9fapTnbblZW4suWw&_nc_ss=703ba&oh=00_AQVTxfJ0nnAHlMv5wCF0UJxShYuHhhTXeAJ3k9orticDKQ&oe=6B19E63B"
+    }
+  }
+]
