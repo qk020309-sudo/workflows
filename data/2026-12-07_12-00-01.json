@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ws4R6d9zuW6l",
+    "time": 1796613785,
+    "expires": 1796656985,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Anonymous participant\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1710858097414590/\n\nPost Text:\nNeed a source for this product. Please contact me.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "5OWK3CW202",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1710858097414590/"
+      },
+      {
+        "id": "Ud8kky6sgB",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Anonymous participant\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1710858097414590/\n\nPost Text:\nNeed a source for this product. Please contact me."
+      }
+    ],
+    "attachment": {
+      "name": "941123547_1896671021679265_1656061434173098995_n.jpg",
+      "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/941123547_1896671021679265_1656061434173098995_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=6xH-fOzVPeoQ7kNvwFXOAKp&_nc_oc=AdqwUmGITGYKNlcXTEoekWbK0cYPZjN2UeI4IJmjEUYe6q2tOl1e7P6D2DC7tlntNU4&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=qoxGROGsUxBdT8a59zrUww&_nc_ss=703ba&oh=00_AQUS_BFQ1e1LqHJrEptOgy_vYnmeekJvLc-znLeDj_MEEQ&oe=6B1C05DA"
+    }
+  }
+]
