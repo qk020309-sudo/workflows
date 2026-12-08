@@ -1,0 +1,343 @@
+[
+  {
+    "id": "sO3GELc3Z3ZJ",
+    "time": 1796713618,
+    "expires": 1796756818,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: IntelligentParsnip8740\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/988483507365486/\n\nPost Text:\nHello all\nI am looking for a Rippa R22 pro mini excavator, R32 excavator and Rhinoceros XN28 and XN25 \n\nI need to export it to Canada. If anyone can have drop a comment\n\nAdditional Images: https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939585025_29246073538376827_3407262417232147519_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=t0UCCbdjplUQ7kNvwGHKLyK&_nc_oc=AdoqNEo5EAuD4cZQwuSBdTnfQ7YXXiOxFkhHW7-Sl42UYD_rCdArqubYeS_VoA5hvD0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=ZZdpX4cCz0lW6qQfAINIjg&_nc_ss=703ba&oh=00_AQVFwdHq_kBosnwZ5RdQr5put7WNWOSgFiQiBjyZreJQ1g&oe=6B1D6592, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939707898_29246073541710160_2077119283647188541_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=nUqOEtkTjjwQ7kNvwHvdAPk&_nc_oc=AdqqySBFQm12UyjaCpA_-zcgzdnNy9KXIRAX86xF3eRbps2t7OhfHYBChE4g_pUkAY4&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=ZZdpX4cCz0lW6qQfAINIjg&_nc_ss=703ba&oh=00_AQXaq0EhTbl3VMnlaholoaoIx2-fU_VXfgVSrNUe4DqPBQ&oe=6B1D802D, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939744228_29246073985043449_551258310392860391_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=k6OvRXXRqSoQ7kNvwE3ST7R&_nc_oc=AdrNiT0Urkgf-uIyRN7k5EC72hbn1nk33w_6csOwPlTIhOUkK9bhrHxQ1Xnivxtdizw&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=ZZdpX4cCz0lW6qQfAINIjg&_nc_ss=703ba&oh=00_AQUtMl5OeahdtsQGE9rvNGgrBnUW4seG2AW82akFROpj6A&oe=6B1D630D, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939708962_29246081875042660_3237768539775008193_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=j9UGs01e08YQ7kNvwERqBm4&_nc_oc=Adogl0x7pA-xfLQbtHueNxg2xHNkHw4Dde1Fta8EksbzU7vfXGgOTei89PRozUOsjBg&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=ZZdpX4cCz0lW6qQfAINIjg&_nc_ss=703ba&oh=00_AQVCXxVeeLPdBIwl6qgnspiMZfXSt5CFOiVlhCQ6oEGNpA&oe=6B1D7956",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "t17D5rB0dQ",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/988483507365486/"
+      },
+      {
+        "id": "sYrqXQhVbf",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: IntelligentParsnip8740\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/988483507365486/\n\nPost Text:\nHello all\nI am looking for a Rippa R22 pro mini excavator, R32 excavator and Rhinoceros XN28 and XN25 \n\nI need to export it to Canada. If anyone can have drop a comment"
+      }
+    ],
+    "attachment": {
+      "name": "939585025_29246073538376827_3407262417232147519_n.jpg",
+      "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939585025_29246073538376827_3407262417232147519_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=t0UCCbdjplUQ7kNvwGHKLyK&_nc_oc=AdoqNEo5EAuD4cZQwuSBdTnfQ7YXXiOxFkhHW7-Sl42UYD_rCdArqubYeS_VoA5hvD0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=ZZdpX4cCz0lW6qQfAINIjg&_nc_ss=703ba&oh=00_AQVFwdHq_kBosnwZ5RdQr5put7WNWOSgFiQiBjyZreJQ1g&oe=6B1D6592"
+    }
+  },
+  {
+    "id": "jHPsp5CI5D2n",
+    "time": 1796713981,
+    "expires": 1796757181,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: IntelligentParsnip8740\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712233370610396/\n\nPost Text:\nI am looking for a Rippa R22 pro mini excavator, R32 excavator and Rhinoceros XN28 and XN25 \n\nI need to export it to Canada. If anyone can have drop a comment\n\nAdditional Images: https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939601171_29246123471705167_6511635536991406124_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=kV4J3kD6YrcQ7kNvwGMCj30&_nc_oc=AdreqrN0LTD8tXIdYQHLNcOsjWuifzRpmMx7vm4N1nXdu2lelIqM45t2j0ODbW5fmPA&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=zS5xNlLZTEvGug0z3EUzOw&_nc_ss=703ba&oh=00_AQUrLCLtmP_tcOqfo30vz1hQ1pMu_tZz1BvttdFlS20oxg&oe=6B1D735D, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939671170_29246123751705139_2337115648290983029_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=hVhgQv1jBkkQ7kNvwEDLClT&_nc_oc=Adr1QeX5IWrJirryTfkyJ8x8YhKttp9wuPkaRnn6aMcWImR_66mSfDtbgW2UhxBDzrw&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=zS5xNlLZTEvGug0z3EUzOw&_nc_ss=703ba&oh=00_AQXlqJn8ONqWcf7UQUqSeC7QgX_vwa-UQbiscuwJJTF0xQ&oe=6B1D75BA, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939601291_29246123485038499_1872669080367106199_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=ZtRvs5SJq8oQ7kNvwGnopMW&_nc_oc=Adq6l7OCsXWVdnOu1dwJXTzpLYTXELVGVIfcuoKH6CRe9kKpKGUYU8cx9j8rkazA4fI&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=zS5xNlLZTEvGug0z3EUzOw&_nc_ss=703ba&oh=00_AQWatkOsHkyERmJS8KmJa2BYUOmtJ1jqKB7tARVMAoyyVw&oe=6B1D8400, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939636935_29246123748371806_3965983767076901724_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=uUrcOPB2qmIQ7kNvwFTPhB9&_nc_oc=AdrUQyd5G3FeO6WnYbi1WlUr_vzx45LU1mkffjtYDWX0EGj_KSIVe2NVc5zIMOZnUrk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=zS5xNlLZTEvGug0z3EUzOw&_nc_ss=703ba&oh=00_AQXVoDAt-nCU_MCzn6h4KbtFNc1Mnid-xZFOPe9KmfQePQ&oe=6B1D8E3F",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "hEdHeNNyMY",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1712233370610396/"
+      },
+      {
+        "id": "oOEBZth6qi",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: IntelligentParsnip8740\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712233370610396/\n\nPost Text:\nI am looking for a Rippa R22 pro mini excavator, R32 excavator and Rhinoceros XN28 and XN25 \n\nI need to export it to Canada. If anyone can have drop a comment"
+      }
+    ],
+    "attachment": {
+      "name": "939601171_29246123471705167_6511635536991406124_n.jpg",
+      "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939601171_29246123471705167_6511635536991406124_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=kV4J3kD6YrcQ7kNvwGMCj30&_nc_oc=AdreqrN0LTD8tXIdYQHLNcOsjWuifzRpmMx7vm4N1nXdu2lelIqM45t2j0ODbW5fmPA&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=zS5xNlLZTEvGug0z3EUzOw&_nc_ss=703ba&oh=00_AQUrLCLtmP_tcOqfo30vz1hQ1pMu_tZz1BvttdFlS20oxg&oe=6B1D735D"
+    }
+  },
+  {
+    "id": "wheMJulMHchq",
+    "time": 1796715659,
+    "expires": 1796758859,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Shipping Agents\nPosted By: Outing Journal\nPoster URL: https://m.facebook.com/outing.journal/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/356642721512782/permalink/2561322994378066/\n\nPost Text:\nI'm looking for a shipping from Indonesia to Africa Ethiopia or from Hong Kong to Africa Ethiopia I want the cheaper rate for by air and by sea我想寻找从印度尼西亚或香港运往非洲埃塞俄比亚的物流服务。请提供空运和海运的报价，我希望能找到价格更优惠的方案。",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "HMGfGLIWES",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/356642721512782/permalink/2561322994378066/"
+      },
+      {
+        "id": "69IelacuVY",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Shipping Agents\nGroup URL: https://www.facebook.com/groups/356642721512782\nPoster Name: Outing Journal\nPost URL: https://m.facebook.com/groups/356642721512782/permalink/2561322994378066/\n\nPost Text:\nI'm looking for a shipping from Indonesia to Africa Ethiopia or from Hong Kong to Africa Ethiopia I want the cheaper rate for by air and by sea???????????????????????????????????????????????????????"
+      }
+    ],
+    "attachment": {
+      "name": "928202010_1009393472246148_1216597037518531333_n.jpg",
+      "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/928202010_1009393472246148_1216597037518531333_n.jpg?stp=cp1_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=xmOGIcja8y8Q7kNvwF9u6m5&_nc_oc=Adph9nCwvJyFmdEEgm4t4hKRQSURErS0EHFJVcmC-ZJn9YWDlmZPCqwIJxSVQNf_Wac&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=yDulm-tL_hhJkUbteE4hEQ&_nc_ss=703ba&oh=00_AQX4O0Qh8747zvh-gGHx6T9eu3qJK7mlnKhpg-9-pH3pHg&oe=6B1D753F"
+    }
+  },
+  {
+    "id": "dSRU5QnzpM1I",
+    "time": 1796716144,
+    "expires": 1796759344,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: IndigoChestnut3123\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712261713940895/\n\nPost Text:\nLooking for suppliers who can provide me these item in reasonable rate with Low MOQ.\nPlease comment down below with your Wechat id.\nThankyou.\n\nAdditional Images: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932989500_2523050772107110_7749210854805764320_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=GvqlVtzwjSAQ7kNvwHg4ihP&_nc_oc=Adq470VfaYFNscqDvUQgQVJRt_ANnELhMiDr5CxzELejaOh111tPF2MzYzUr80jxl4c&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=wnNSouexyBraCkebALguJQ&_nc_ss=703ba&oh=00_AQVNg9-PQdXhGH4Yl7KodZH6dyp-NBQpifHSBu6Ld5mTOQ&oe=6B1D6FA0, https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935112889_2523050808773773_7614862467258655064_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=kUHexjwYy50Q7kNvwH3q7HD&_nc_oc=Adp-oImneMlznO5XgW9R3G9CXeo8lt1yMyo29hv-ce6PyjluLrTVX4b_PPGeE6NgD1E&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=wnNSouexyBraCkebALguJQ&_nc_ss=703ba&oh=00_AQWvGBZUTZYcAnXV0PPWKcX26fOkBhi7vy3GgtwNGwnGVA&oe=6B1D98D0, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935079595_2523050838773770_3317618344326509765_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=Ta27suyWdnAQ7kNvwFmB9kK&_nc_oc=AdqA393pfyoRj7spxFjfZRAD-8f6u4KBnPeN_GLHxk71dny4lvbfHN0rbm7w9KMXwBs&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=wnNSouexyBraCkebALguJQ&_nc_ss=703ba&oh=00_AQVxC1eESbhoIzzEqNEL2Cgo1nCKjNjU8hAFr2DDksEJaA&oe=6B1D6E06, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934378517_2523050885440432_7981021003759300628_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=jnjGJ9CAXcUQ7kNvwE5ovUX&_nc_oc=Ado3FP-ZSUSVN3C3ih6sfxGKgZuE-OC8H6jODyZ_DMrmeoHE7c5PPDxR9Cx3cShNFrg&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=wnNSouexyBraCkebALguJQ&_nc_ss=703ba&oh=00_AQWFyMb0CBRXAmkJT9LuboDPfzPc5dMUziOyBk8THINZkg&oe=6B1D75F2, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934689444_2523050922107095_504764048221694334_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=KkGVKKyqx24Q7kNvwEQRj7Z&_nc_oc=AdrZzZdCZ_GpreEav5FDIB8wHWnikZatTybuPArflbqkkq5b60xExsnlw3pM9JDqEWg&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=wnNSouexyBraCkebALguJQ&_nc_ss=703ba&oh=00_AQWW-4dIu3qvVlsCTbXodWp-vksnKeDvV9lMeBG6o2Yalw&oe=6B1D9EE7, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937322021_2523050968773757_4134708093159299114_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=Xw3EVZ3l-egQ7kNvwHFK41x&_nc_oc=Adq56XNQqNiMC3WPvwUbNWlzMckx_RFbAg4z-ogbvZdlwqVmm8zi0jG4naS0HKEfhqQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=wnNSouexyBraCkebALguJQ&_nc_ss=703ba&oh=00_AQWyHZ6kkUbowD83NWfm7nYe-VjyhvNlcrfeVhpx1h5Neg&oe=6B1D8F60, https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/933501267_2523051005440420_5051653127133204823_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=dq6FnglxXsQQ7kNvwFctmHK&_nc_oc=Adpe8ocYBFxFgZb2lNbkWirQL2FCwlnNA9llmdzG17z-Skph2hAIg7Kz_VT1ac-sp7o&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=wnNSouexyBraCkebALguJQ&_nc_ss=703ba&oh=00_AQWOrpQPbr9QMJGQw3kFs41ty9OyqViY5zj7--FZGUNr7A&oe=6B1D9D09, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935838730_2523051058773748_1168442070012988613_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=NgV17vmS-UYQ7kNvwHJTC8G&_nc_oc=AdrXBTFmonkt8EIAc8NhS4jjaxBpN5FIuB2ccDdnjX9iX-MK164pG_A-sBaT7pDdLxE&_nc_ad=z-m&_nc_cid=0&",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "1f2cUh1qnc",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1712261713940895/"
+      },
+      {
+        "id": "2dvWbv2Fog",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: IndigoChestnut3123\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712261713940895/\n\nPost Text:\nLooking for suppliers who can provide me these item in reasonable rate with Low MOQ.\nPlease comment down below with your Wechat id.\nThankyou."
+      }
+    ],
+    "attachment": {
+      "name": "932989500_2523050772107110_7749210854805764320_n.jpg",
+      "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932989500_2523050772107110_7749210854805764320_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=GvqlVtzwjSAQ7kNvwHg4ihP&_nc_oc=Adq470VfaYFNscqDvUQgQVJRt_ANnELhMiDr5CxzELejaOh111tPF2MzYzUr80jxl4c&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=wnNSouexyBraCkebALguJQ&_nc_ss=703ba&oh=00_AQVNg9-PQdXhGH4Yl7KodZH6dyp-NBQpifHSBu6Ld5mTOQ&oe=6B1D6FA0"
+    }
+  },
+  {
+    "id": "2g4yH4f3k8ZG",
+    "time": 1796718657,
+    "expires": 1796761857,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Anonymous participant\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712296433937423/\n\nPost Text:\nLf: supplier of phones (iphone, samsung, any phones) located in Hongkong or China.\n\nComment down so that I can check your company profile.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "0QkjkpHO8d",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1712296433937423/"
+      },
+      {
+        "id": "WsFdGTURPk",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Anonymous participant\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712296433937423/\n\nPost Text:\nLf: supplier of phones (iphone, samsung, any phones) located in Hongkong or China.\n\nComment down so that I can check your company profile."
+      }
+    ]
+  },
+  {
+    "id": "Y3FOc7rxLBgx",
+    "time": 1796718781,
+    "expires": 1796761981,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Anonymous participant\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712298697270530/\n\nPost Text:\nHello! Looking for a reliable supplier from China of Laura Ashley Adult Sleepwear. Or Any Brand. Can contact in Wechat send your qr",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "ginRp8sqFJ",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1712298697270530/"
+      },
+      {
+        "id": "g2fWC41uqB",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Anonymous participant\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712298697270530/\n\nPost Text:\nHello! Looking for a reliable supplier from China of Laura Ashley Adult Sleepwear. Or Any Brand. Can contact in Wechat send your qr"
+      }
+    ]
+  },
+  {
+    "id": "eYUVojJz6unD",
+    "time": 1796734641,
+    "expires": 1796777841,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Maame Naturals\nPoster URL: https://m.facebook.com/Majonaturals7/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712525777247822/\n\nPost Text:\nhi i am looking for someone to work with that can find me buyers for my products in china and hongkong if you are interested in working with me please dm and drop your number",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "yIgyipXFGz",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1712525777247822/"
+      },
+      {
+        "id": "2OpstKTcEY",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Maame Naturals\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712525777247822/\n\nPost Text:\nhi i am looking for someone to work with that can find me buyers for my products in china and hongkong if you are interested in working with me please dm and drop your number"
+      }
+    ]
+  },
+  {
+    "id": "JwhUKoghNS60",
+    "time": 1796739574,
+    "expires": 1796782774,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: Dropshipping\nPosted By: Alexis Froc\nPoster URL: https://m.facebook.com/profile.php?id=61597143152010\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/567695894386394/permalink/1921715815651055/\n\nPost Text:\nHello everyone 👋\n\nI'm launching a Shopify store in the baby products niche, and I'm looking for a reliable sourcing agent in China.\n\nMy product: a diaper bag in vegan leather, premium style.\n\nAll orders will be delivered to customers in France.\n\nI need:\n- to find the right supplier at the best price\n- to ship orders one by one to my customers in France (8-12 days max, customs duties included)\n- quality control with photos before each shipment\n- later, to add my logo and custom packaging\n\nIf you are an agent, or if you know a trustworthy one, please send me a private message with your conditions (commission, delivery times) and, if possible, customer reviews.\n\n`Thanks in advance!`",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "0Lf8TjoXc0",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/567695894386394/permalink/1921715815651055/"
+      },
+      {
+        "id": "DL2MPJqnue",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: Dropshipping\nGroup URL: https://www.facebook.com/groups/567695894386394\nPoster Name: Alexis Froc\nPost URL: https://m.facebook.com/groups/567695894386394/permalink/1921715815651055/\n\nPost Text:\nHello everyone ??\n\nI'm launching a Shopify store in the baby products niche, and I'm looking for a reliable sourcing agent in China.\n\nMy product: a diaper bag in vegan leather, premium style.\n\nAll orders will be delivered to customers in France.\n\nI need:\n- to find the right supplier at the best price\n- to ship orders one by one to my customers in France (8-12 days max, customs duties included)\n- quality control with photos before each shipment\n- later, to add my logo and custom packaging\n\nIf you are an agent, or if you know a trustworthy one, please send me a private message with your conditions (commission, delivery times) and, if possible, customer reviews.\n\n`Thanks in advance!`"
+      }
+    ]
+  },
+  {
+    "id": "U2VFvkQQEPz4",
+    "time": 1796740393,
+    "expires": 1796783593,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: Dropshipping Agent\nPosted By: Alexis Froc\nPoster URL: https://m.facebook.com/profile.php?id=61597143152010\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1468576564803005/\n\nPost Text:\nHello everyone 👋\n\nI'm launching a Shopify store in the baby products niche, and I'm looking for a reliable sourcing agent in China.\n\nMy product: a diaper bag in vegan leather, premium style.\n\nAll orders will be delivered to customers in France.\n\nI need:\n- to find the right supplier at the best price\n- to ship orders one by one to my customers in France (8-12 days max, customs duties included)\n- quality control with photos before each shipment\n- later, to add my logo and custom packaging\n\nIf you are an agent, or if you know a trustworthy one, please send me a private message with your conditions (commission, delivery times) and, if possible, customer reviews.\n\n`Thanks in advance!`",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "1CXYulTb0I",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/578609290466408/permalink/1468576564803005/"
+      },
+      {
+        "id": "RlnvGlDz4N",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/578609290466408\nPoster Name: Alexis Froc\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1468576564803005/\n\nPost Text:\nHello everyone ??\n\nI'm launching a Shopify store in the baby products niche, and I'm looking for a reliable sourcing agent in China.\n\nMy product: a diaper bag in vegan leather, premium style.\n\nAll orders will be delivered to customers in France.\n\nI need:\n- to find the right supplier at the best price\n- to ship orders one by one to my customers in France (8-12 days max, customs duties included)\n- quality control with photos before each shipment\n- later, to add my logo and custom packaging\n\nIf you are an agent, or if you know a trustworthy one, please send me a private message with your conditions (commission, delivery times) and, if possible, customer reviews.\n\n`Thanks in advance!`"
+      }
+    ]
+  },
+  {
+    "id": "ivK5DkRTMAG0",
+    "time": 1796740395,
+    "expires": 1796783595,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: Dropshipping Agent\nPosted By: Poffy Pop\nPoster URL: https://m.facebook.com/profile.php?id=61597409213705\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1468640504796611/\n\nPost Text:\nHello,\nI am looking for a fulfillment agent who can automatically process and ship orders from my Shopify store to France, Belgium, and Switzerland.\n\nThe product is a 3D coloring marker kit with ink that expands when heated with a hairdryer after drawing.\n\nCould you please provide me with the following information:\n\n* Total cost per order, including product, handling, and shipping.\n\n* Delivery times for each country.\n\n* Shopify integration options.\n\n* Custom packaging options with my own branding.\n\nI am looking for a reliable partner for a long-term business relationship.\n\nThank you in advance for your response.\n\nBest regards.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "WywmgzTsFc",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/578609290466408/permalink/1468640504796611/"
+      },
+      {
+        "id": "fbDBf2jTpc",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/578609290466408\nPoster Name: Poffy Pop\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1468640504796611/\n\nPost Text:\nHello,\nI am looking for a fulfillment agent who can automatically process and ship orders from my Shopify store to France, Belgium, and Switzerland.\n\nThe product is a 3D coloring marker kit with ink that expands when heated with a hairdryer after drawing.\n\nCould you please provide me with the following information:\n\n* Total cost per order, including product, handling, and shipping.\n\n* Delivery times for each country.\n\n* Shopify integration options.\n\n* Custom packaging options with my own branding.\n\nI am looking for a reliable partner for a long-term business relationship.\n\nThank you in advance for your response.\n\nBest regards."
+      }
+    ]
+  },
+  {
+    "id": "8ClcSbZDjazx",
+    "time": 1796741353,
+    "expires": 1796784553,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: MotivatedTangerine786\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712636280570105/\n\nPost Text:\nNeed parmanent every item sourcer (paid sourcer)",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "kPJQ9EtPad",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1712636280570105/"
+      },
+      {
+        "id": "CzRQXV0Hxa",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: MotivatedTangerine786\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712636280570105/\n\nPost Text:\nNeed parmanent every item sourcer (paid sourcer)"
+      }
+    ]
+  },
+  {
+    "id": "Prv6LmuNywog",
+    "time": 1796743643,
+    "expires": 1796786843,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: Benjamin Fauconnet\nPoster URL: https://m.facebook.com/fauconnet.benjamin/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/988868670660303/\n\nPost Text:\nRecherche agent spécialisé en jouets sensoriels\n\nEntreprise e-commerce française déjà bien installée, nous cherchons un agent spécialisé dans les jouets sensoriels pour enfants et adultes, qui connaît bien la conformité européenne.\n\nOn cherche un partenaire sérieux et fiable, pour travailler sur le long terme :\n• Une bonne connaissance des usines de jouets sensoriels\n• Une bonne connaissance des règles de conformité européennes\n• Une qualité constante d'une commande à l'autre\n• De la transparence et une communication claire\n\nNous parlons uniquement français, mais échanger en anglais par mail n'est pas un problème pour nous. Une personne française ou qui parle très bien français sera un vrai plus.\nSi c'est ta spécialité, envoie-moi un message privé avec ta présentation, ton expérience et les produits sur lesquels tu travailles.\n\nOffres sérieuses uniquement. Merci !",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "CqdMMIFvto",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/988868670660303/"
+      },
+      {
+        "id": "HyNCX0ZfHw",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: Benjamin Fauconnet\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/988868670660303/\n\nPost Text:\nRecherche agent sp�cialis� en jouets sensoriels\n\nEntreprise e-commerce fran�aise d�j� bien install�e, nous cherchons un agent sp�cialis� dans les jouets sensoriels pour enfants et adultes, qui conna�t bien la conformit� europ�enne.\n\nOn cherche un partenaire s�rieux et fiable, pour travailler sur le long terme :\n? Une bonne connaissance des usines de jouets sensoriels\n? Une bonne connaissance des r�gles de conformit� europ�ennes\n? Une qualit� constante d'une commande � l'autre\n? De la transparence et une communication claire\n\nNous parlons uniquement fran�ais, mais �changer en anglais par mail n'est pas un probl�me pour nous. Une personne fran�aise ou qui parle tr�s bien fran�ais sera un vrai plus.\nSi c'est ta sp�cialit�, envoie-moi un message priv� avec ta pr�sentation, ton exp�rience et les produits sur lesquels tu travailles.\n\nOffres s�rieuses uniquement. Merci !"
+      }
+    ]
+  },
+  {
+    "id": "q9dcycDmbfL7",
+    "time": 1796744116,
+    "expires": 1796787316,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: Benjamin Fauconnet\nPoster URL: https://m.facebook.com/fauconnet.benjamin/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/988876453992858/\n\nPost Text:\nRecherche agent spécialisé en jouets sensoriels \n\nEntreprise e-commerce française déjà bien installée, nous cherchons un agent spécialisé dans les jouets sensoriels pour enfants et adultes, qui connaît bien la conformité européenne.\n\nOn cherche un partenaire sérieux et fiable, pour travailler sur le long terme :\n\n• Une bonne connaissance des usines de jouets sensoriels\n• Une bonne connaissance des règles de conformité européennes\n• Une qualité constante d'une commande à l'autre\n• De la transparence et une communication claire\n\nNous parlons uniquement français, mais échanger en anglais par mail n'est pas un problème pour nous. Une personne française ou qui parle très bien français sera un vrai plus.\nSi c'est ta spécialité, envoie-moi un message privé avec ta présentation, ton expérience et les produits sur lesquels tu travailles.\n\nOffres sérieuses uniquement. Merci !",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "B10j2goyQf",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/988876453992858/"
+      },
+      {
+        "id": "UnTctlW9cE",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: Benjamin Fauconnet\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/988876453992858/\n\nPost Text:\nRecherche agent sp�cialis� en jouets sensoriels \n\nEntreprise e-commerce fran�aise d�j� bien install�e, nous cherchons un agent sp�cialis� dans les jouets sensoriels pour enfants et adultes, qui conna�t bien la conformit� europ�enne.\n\nOn cherche un partenaire s�rieux et fiable, pour travailler sur le long terme :\n\n? Une bonne connaissance des usines de jouets sensoriels\n? Une bonne connaissance des r�gles de conformit� europ�ennes\n? Une qualit� constante d'une commande � l'autre\n? De la transparence et une communication claire\n\nNous parlons uniquement fran�ais, mais �changer en anglais par mail n'est pas un probl�me pour nous. Une personne fran�aise ou qui parle tr�s bien fran�ais sera un vrai plus.\nSi c'est ta sp�cialit�, envoie-moi un message priv� avec ta pr�sentation, ton exp�rience et les produits sur lesquels tu travailles.\n\nOffres s�rieuses uniquement. Merci !"
+      }
+    ]
+  }
+]
