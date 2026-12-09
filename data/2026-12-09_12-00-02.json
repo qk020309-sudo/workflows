@@ -1,0 +1,280 @@
+[
+  {
+    "id": "daxTEd1Zf2YZ",
+    "time": 1796751557,
+    "expires": 1796794757,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Emmanuel Duchard\nPoster URL: https://m.facebook.com/Emmanuelduchard04/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712800010553732/\n\nPost Text:\nHi! I am looking for a supplier that manufactures this type of product—chest protection for cold weather for motorcycling—thank you.\nPlease contact me on whatsapp ‪+33 7 46 48 75 33‬\n\nAdditional Images: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939649447_1685272819767021_8881805007723226633_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=K3EMuosHq8IQ7kNvwH-mVSJ&_nc_oc=AdpNSQF_e9HnT195AlAqPNyoTmSu0hxdQ1WNtydidUWwkIcGjwZKK_s8anZvRuJpERQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=aFu5jlHAn8iYZLO-mCyuRA&_nc_ss=703ba&oh=00_AQWNeRxCBUEcojDf9PWmqLDX8dSBPL2SfHMIdq-v8tIQWA&oe=6B1E2E0C, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939649584_1685272859767017_7190137728326744825_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=PrWRbr9Q7XUQ7kNvwE9jLaA&_nc_oc=AdqnaTW_j1JYrTY1G39HUnl629btvxXVO539w-YAiJxvpP6sBjXTRujzKlDMeI6bCJs&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=aFu5jlHAn8iYZLO-mCyuRA&_nc_ss=703ba&oh=00_AQXpDUctGxbyyfiOhI-UlgVAZjwPNU6hS9NBqIWm7JjuJw&oe=6B1E19A3, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939585047_1685272823100354_5916753193665743148_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=_Efspr0xH2oQ7kNvwGCE_mi&_nc_oc=AdoERl3rvEoUlIahNKE663eL_d-PE5JlGRd2ZuX9-MHidAVnphZIHW2ax0GKME-DcgU&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=aFu5jlHAn8iYZLO-mCyuRA&_nc_ss=703ba&oh=00_AQXMdSf5ab2n9LjaUCXHzpvhQnwTeX98_tvp3gOnP_yCaw&oe=6B1DFAFF, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939708530_1685272856433684_2091265558601239487_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=ZVwocsyk6GEQ7kNvwGCkZJJ&_nc_oc=AdpfvnCbjjEae-FI0lUpS65CQhLmtvbRzZgWAaXQ5jwkMw7EdWHFKya7M41Bjjc5kis&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=aFu5jlHAn8iYZLO-mCyuRA&_nc_ss=703ba&oh=00_AQW4PPB1jl7c-_iumymOa7sgZoRAITmDrGUDwpDQftNu9A&oe=6B1E15C5",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "oVCkETtrTK",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1712800010553732/"
+      },
+      {
+        "id": "t6CnsYBRvt",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Emmanuel Duchard\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712800010553732/\n\nPost Text:\nHi! I am looking for a supplier that manufactures this type of product?chest protection for cold weather for motorcycling?thank you.\nPlease contact me on whatsapp ?+33 7 46 48 75 33?"
+      }
+    ],
+    "attachment": {
+      "name": "939649447_1685272819767021_8881805007723226633_n.jpg",
+      "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939649447_1685272819767021_8881805007723226633_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=K3EMuosHq8IQ7kNvwH-mVSJ&_nc_oc=AdpNSQF_e9HnT195AlAqPNyoTmSu0hxdQ1WNtydidUWwkIcGjwZKK_s8anZvRuJpERQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=aFu5jlHAn8iYZLO-mCyuRA&_nc_ss=703ba&oh=00_AQWNeRxCBUEcojDf9PWmqLDX8dSBPL2SfHMIdq-v8tIQWA&oe=6B1E2E0C"
+    }
+  },
+  {
+    "id": "Tay4fQixBYdW",
+    "time": 1796767148,
+    "expires": 1796810348,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Pradeep App\nPoster URL: https://m.facebook.com/pradeep.app.14/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712994260534307/\n\nPost Text:\nI need a supplier\n+94 715737724\n\nAdditional Images: https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937204647_1868666564258278_5729713156400958533_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=g3oT99mAlbgQ7kNvwEflA6J&_nc_oc=Ado54rCH7-RQ8vzW-TZc2TWJUCn6XztiOQGZbgocWheJ-F6Vays1dvQ0fn9L7j6EAxY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=GI21BFgglQVUMPTH7F_tuA&_nc_ss=703ba&oh=00_AQVbbLsZzc4rUg-pLOlhiJa5znVwABHQRGfIdrhFdmMOKg&oe=6B1E6B0A, https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938464149_1868666600924941_2167857174767127254_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=Nlw4plXvsDwQ7kNvwGyKxRN&_nc_oc=AdqxN6lnNLlWhdj2Pe1W9ANWd9iTctY7JGGzXcm9esRptuBHgIFuElqKLeBiypt4AqY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=GI21BFgglQVUMPTH7F_tuA&_nc_ss=703ba&oh=00_AQVRVkH3jtSUYR91m1j1a1OTLZCeaFqn_-FAKfa93xYYJg&oe=6B1E4DD5, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/934356070_1868666654258269_6126531040921515242_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=AyJDf9LyDagQ7kNvwHjm-mr&_nc_oc=Adp60u5OtkbySdUEpkxjrPtcpRk2gorbANB-3b59FKboFOT5667DJx-pM2UoEZUih1M&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=GI21BFgglQVUMPTH7F_tuA&_nc_ss=703ba&oh=00_AQW059Wl5krButhgWTVFQR-vv9ktusCYpMYYqu_I535wxw&oe=6B1E4A58, https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/934771526_1868666707591597_3106894839357664865_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=jNivW85FxMkQ7kNvwGHVeRZ&_nc_oc=AdpfejY3M22rfuhuQKun4q5ukU3GyMJ1rmlGY1L7nxFTZklTvg2fkPAeMIoHVCxO95Y&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=GI21BFgglQVUMPTH7F_tuA&_nc_ss=703ba&oh=00_AQVlEguRw4GqmNIv2EXOO30DGZ6V0dkzrGzLs9gcwTfapg&oe=6B1E4867, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/936665088_1868666757591592_1586130415376706746_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=hacycdJJEzMQ7kNvwF3zPe1&_nc_oc=AdqUyG6nadunpejFHq4ImUUkoXGU4WHdaPo5jCcgXuPUTdUJ7B0uclLWgfupl-d3nGw&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=GI21BFgglQVUMPTH7F_tuA&_nc_ss=703ba&oh=00_AQUnGAzRF1HEJa8Awbl65sBoeeyZi6K7QrDyCLhbh4dWqg&oe=6B1E4016, https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/933844622_1868666797591588_24490609305531024_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=Jpis2c-BwJgQ7kNvwGN2PyQ&_nc_oc=AdqVgp8EqUXQI32MySO1ZZs5bnTc47CjwDByhFUCserpCRTdVkvsdy1m1I5tz8COEWI&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=GI21BFgglQVUMPTH7F_tuA&_nc_ss=703ba&oh=00_AQVxon034wCwdnwXo0CDed0ioNabiOf0cwW-w1h_lO8mnw&oe=6B1E61F2",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "LCppFs3Co3",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1712994260534307/"
+      },
+      {
+        "id": "Cisve16Z3h",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Pradeep App\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1712994260534307/\n\nPost Text:\nI need a supplier\n+94 715737724"
+      }
+    ],
+    "attachment": {
+      "name": "937204647_1868666564258278_5729713156400958533_n.jpg",
+      "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937204647_1868666564258278_5729713156400958533_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=g3oT99mAlbgQ7kNvwEflA6J&_nc_oc=Ado54rCH7-RQ8vzW-TZc2TWJUCn6XztiOQGZbgocWheJ-F6Vays1dvQ0fn9L7j6EAxY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=GI21BFgglQVUMPTH7F_tuA&_nc_ss=703ba&oh=00_AQVbbLsZzc4rUg-pLOlhiJa5znVwABHQRGfIdrhFdmMOKg&oe=6B1E6B0A"
+    }
+  },
+  {
+    "id": "kb4T4ydCFgOS",
+    "time": 1796768592,
+    "expires": 1796811792,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Emmanuel Duchard\nPoster URL: https://m.facebook.com/Emmanuelduchard04/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1713010697199330/\n\nPost Text:\nHi! I am looking for a supplier that manufactures this type of product—chest protection for cold weather for motorcycling—thank you.\nPlease contact me on whatsapp ‪ +33 7 53 32 63 05\n\nAdditional Images: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939637310_1685480859746217_3755764181417205043_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=6KyQkJDm_eQQ7kNvwHj0VGh&_nc_oc=AdoA9ipV3oV2OiwSp0eLKp_NxPtVTsw795Otrcij2NONJUWol6SH4tQy1l7cMSB2FHQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=CrOf5iey45TA1l6-IHFScw&_nc_ss=703ba&oh=00_AQUglBAWJKQduO8xj4WUCbLhqP1-IoVp6I1mUm1ceGY28w&oe=6B1E660D, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939709593_1685480946412875_1981971782595557000_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=47cxDg4KPi4Q7kNvwFyyq56&_nc_oc=AdoW3asHQGblwbIy123LE-YuzECCgkJDZrC3_p2k76VBfMXz0pA4bkM53mE5Ojk5lII&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=CrOf5iey45TA1l6-IHFScw&_nc_ss=703ba&oh=00_AQWxewDbIOlEvzn9DtxWQlaeRXfGQRaN8ECOqD5Di7hbdA&oe=6B1E651E, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939637267_1685480876412882_1024009505103012509_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=nCm7qU1PwkEQ7kNvwHdYRxK&_nc_oc=AdqK7cda92MTJitDqhWr7sykwn3MreSRa4IOI-DGgM9DUfCILpBI74Se6azlYKR6Bfo&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=CrOf5iey45TA1l6-IHFScw&_nc_ss=703ba&oh=00_AQV-SVnrjSYcjT7DCMXazt3MT-VN9a2sqj4EB2zjGUvvkQ&oe=6B1E6036, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939601936_1685480923079544_7733107276209960949_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=CWeBwOwi9FAQ7kNvwFo_VjN&_nc_oc=Adp-4ylyv0YoLKiqsmFJ3ZKnlOxqAa48s2i-0usDFbQYef9ZX3ovu0y8x327Z8H-ieI&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=CrOf5iey45TA1l6-IHFScw&_nc_ss=703ba&oh=00_AQVJFKuhbmSj5zzK1i5z4a3GHyG0VVwCJourOn9n3TH73g&oe=6B1E4C33",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "7A7Qq45GUH",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1713010697199330/"
+      },
+      {
+        "id": "tY4XGXx9JQ",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Emmanuel Duchard\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1713010697199330/\n\nPost Text:\nHi! I am looking for a supplier that manufactures this type of product?chest protection for cold weather for motorcycling?thank you.\nPlease contact me on whatsapp ? +33 7 53 32 63 05"
+      }
+    ],
+    "attachment": {
+      "name": "939637310_1685480859746217_3755764181417205043_n.jpg",
+      "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939637310_1685480859746217_3755764181417205043_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=6KyQkJDm_eQQ7kNvwHj0VGh&_nc_oc=AdoA9ipV3oV2OiwSp0eLKp_NxPtVTsw795Otrcij2NONJUWol6SH4tQy1l7cMSB2FHQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=CrOf5iey45TA1l6-IHFScw&_nc_ss=703ba&oh=00_AQUglBAWJKQduO8xj4WUCbLhqP1-IoVp6I1mUm1ceGY28w&oe=6B1E660D"
+    }
+  },
+  {
+    "id": "4hJpN3iNTl7f",
+    "time": 1796776140,
+    "expires": 1796819340,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: AdventurousCorgi2494\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1713096887190711/\n\nPost Text:\nHello, does anyone know a way to get a Rippa R32 pro ? Rippa is refusing to sell to us this model as it’s not open for retail. We need someone who can convince them or have a way to get one as soon as possible",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "NaIh7wn5GB",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1713096887190711/"
+      },
+      {
+        "id": "PcmNX6iWDF",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: AdventurousCorgi2494\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1713096887190711/\n\nPost Text:\nHello, does anyone know a way to get a Rippa R32 pro ? Rippa is refusing to sell to us this model as it?s not open for retail. We need someone who can convince them or have a way to get one as soon as possible"
+      }
+    ],
+    "attachment": {
+      "name": "939744390_29255563314094516_723304374566124916_n.jpg",
+      "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939744390_29255563314094516_723304374566124916_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=c76m4fO6C5IQ7kNvwFdlpBU&_nc_oc=Adp3bAiMay2XFDj8EGosgSGE3NhhNj6hpL3bSBI9T9_iEIKG8MF1M2GsOCQUlhdIYMo&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=6NO-EEAiwItBXVTxgGQJYA&_nc_ss=703ba&oh=00_AQWpuni1QKL8881NVfhb8J-3syh_tCqB-YtI8kwbS3Eqaw&oe=6B1E7E1C"
+    }
+  },
+  {
+    "id": "XxqCLLIXUNyv",
+    "time": 1796776143,
+    "expires": 1796819343,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: AdventurousCorgi2494\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/989249893955514/\n\nPost Text:\nHello, does anyone know a way to get a Rippa R32 pro ? Rippa is refusing to sell to us this model as it’s not open for retail. We need someone who can convince them or have a way to get one as soon as possible",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "CVHEyQLutU",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/989249893955514/"
+      },
+      {
+        "id": "UuoVKxeYSX",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: AdventurousCorgi2494\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/989249893955514/\n\nPost Text:\nHello, does anyone know a way to get a Rippa R32 pro ? Rippa is refusing to sell to us this model as it?s not open for retail. We need someone who can convince them or have a way to get one as soon as possible"
+      }
+    ],
+    "attachment": {
+      "name": "939637175_29255558004095047_4064698882363188963_n.jpg",
+      "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939637175_29255558004095047_4064698882363188963_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=xVGXADGLlX0Q7kNvwGBNl6I&_nc_oc=Adqrr79zXKADAtxdssIMzgzeGvB7B5vjXkuLan4HwB9NgCk5k4g4NUV6LwfkEh3OY88&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=EMFUVy8wJSOGP4N_peh2gw&_nc_ss=703ba&oh=00_AQVIyURbwGhK6l0E8o2OCdb03T4Kys5QtakTFCUujafGlQ&oe=6B1E72BC"
+    }
+  },
+  {
+    "id": "cLntGqcEYQg8",
+    "time": 1796780828,
+    "expires": 1796824028,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Betty Xiong\nPoster URL: https://m.facebook.com/profile.php?id=100083027195233\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1713158410517892/\n\nPost Text:\nTrust is not built by words, it's built by how you handle someone's goods.❤\nToday, we received several packages from different suppliers for an overseas client.\n\nDifferent products. Different packages. One responsibility.\n\nBefore shipping anything overseas, we carefully:\n\n✔️ Checked the quantities\n✔️ Inspected the products for visible defects or damage\n✔️ Sorted and organized everything\n✔️ Repacked the goods to make them ready for international shipping\n\nFor us, this isn't just about putting products into a box.\n\nIt's about understanding that every package represents someone's money, time, business and trust.\n\nWhen you buy from China, you shouldn't have to worry about what happens to your products after your suppliers send them out.\n\nThat's why having someone reliable on the ground makes a difference.\n\nYour business is overseas. Your trusted hands can be in China.\n\nNeed someone in China to receive, inspect, consolidate and ship your purchases?\n\nI'm here to help.\n\n#ChinaSourcing #Truste...\n\nAdditional Images: https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/933423382_1159317853512444_1906908604919239918_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=3x7Z1hlt4HMQ7kNvwG5nA3k&_nc_oc=Adozlj06HKnNSh53UVmSXMWCLYw9KSp3Ti_2VHU7BIaQK1QGQQDnEJn5S9HDUW3dZyU&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=TyDWaUH0WaUghdUSrmeYOQ&_nc_ss=703ba&oh=00_AQULL-LBr3zzlhJ6lRSzAH7E5RzaNIbc5Jgrsr1JSZa0FA&oe=6B1E70AA, https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/933422667_1159317893512440_4305843611200947218_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=g-IpNJT0xv0Q7kNvwFfdqUQ&_nc_oc=AdqCDYipEvOAbTDmGEihPMf2X6YD4T38IHjWDanvXU1dfzKkFJffWeHPQnWn34SqVO8&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=TyDWaUH0WaUghdUSrmeYOQ&_nc_ss=703ba&oh=00_AQWGrroM9qNBuK7IlgHZdDP7Cdln-iPfvsu23nsnwQxVgA&oe=6B1E7C21",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "vOK7nCeyCs",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1713158410517892/"
+      },
+      {
+        "id": "ZrLRfQ0Lun",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Betty Xiong\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1713158410517892/\n\nPost Text:\nTrust is not built by words, it's built by how you handle someone's goods.?\nToday, we received several packages from different suppliers for an overseas client.\n\nDifferent products. Different packages. One responsibility.\n\nBefore shipping anything overseas, we carefully:\n\n?? Checked the quantities\n?? Inspected the products for visible defects or damage\n?? Sorted and organized everything\n?? Repacked the goods to make them ready for international shipping\n\nFor us, this isn't just about putting products into a box.\n\nIt's about understanding that every package represents someone's money, time, business and trust.\n\nWhen you buy from China, you shouldn't have to worry about what happens to your products after your suppliers send them out.\n\nThat's why having someone reliable on the ground makes a difference.\n\nYour business is overseas. Your trusted hands can be in China.\n\nNeed someone in China to receive, inspect, consolidate and ship your purchases?\n\nI'm here to help.\n\n#ChinaSourcing #TrustedSourcingPartner #ChinaBuyingAgent #QualityControl"
+      }
+    ],
+    "attachment": {
+      "name": "933423382_1159317853512444_1906908604919239918_n.jpg",
+      "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/933423382_1159317853512444_1906908604919239918_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=3x7Z1hlt4HMQ7kNvwG5nA3k&_nc_oc=Adozlj06HKnNSh53UVmSXMWCLYw9KSp3Ti_2VHU7BIaQK1QGQQDnEJn5S9HDUW3dZyU&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=TyDWaUH0WaUghdUSrmeYOQ&_nc_ss=703ba&oh=00_AQULL-LBr3zzlhJ6lRSzAH7E5RzaNIbc5Jgrsr1JSZa0FA&oe=6B1E70AA"
+    }
+  },
+  {
+    "id": "ho87SEm4Fwwt",
+    "time": 1796781543,
+    "expires": 1796824743,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Nova Wave\nPoster URL: https://m.facebook.com/RockeyRisefreelance/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1713166653850401/\n\nPost Text:\nURGENT – Looking for a Reliable Manufacturer\nSeeking a supplier capable of custom manufacturing the product shown below.\n\n* Order quantity: 300–500 units\n\n* Competitive unit pricing\n\n* Shipping costs to the USA\n\n* Fast production and delivery before Christmas (December 25)\n\nReady to proceed immediately. Please contact me with your quotation and confirmed production and delivery timelines.\n\nWhatsApp: +1 438 527 4557 (Canada)\n\nSerious suppliers only.\n\nAdditional Images: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938189286_1191886416529639_6281881583121037926_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=jFZCW0VqD50Q7kNvwHdYVui&_nc_oc=AdoeuWQe35yRUeR-wo62tXflx_Ke923EgwpoMbyDG9bkszQh3Lu0LPqnICNISd0MU2k&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=3FKTdI0Qicr-mXBKimdB0A&_nc_ss=703ba&oh=00_AQUz1rsJhzqdpzr8ctF0lCL64XAfxt4vu4V-CCZYE1QcsQ&oe=6B1E931A, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932534966_1191886429862971_9030612308615380247_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=2wt2UTQRmuIQ7kNvwFdttSX&_nc_oc=AdpmSKrU0kejTTxzmtrsVyaTHMuN3zGpq3R5rH6fZJZSSyeOlyteGvfJYLKNUUTRuuY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=3FKTdI0Qicr-mXBKimdB0A&_nc_ss=703ba&oh=00_AQU6mV-c-1qYCdGddtEoIn61Ef_3kcJJe8OrmtCyghns-w&oe=6B1E8AC1",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "DdSFJAotOn",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1713166653850401/"
+      },
+      {
+        "id": "d2QTCQxi3h",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Nova Wave\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1713166653850401/\n\nPost Text:\nURGENT ? Looking for a Reliable Manufacturer\nSeeking a supplier capable of custom manufacturing the product shown below.\n\n* Order quantity: 300?500 units\n\n* Competitive unit pricing\n\n* Shipping costs to the USA\n\n* Fast production and delivery before Christmas (December 25)\n\nReady to proceed immediately. Please contact me with your quotation and confirmed production and delivery timelines.\n\nWhatsApp: +1 438 527 4557 (Canada)\n\nSerious suppliers only."
+      }
+    ],
+    "attachment": {
+      "name": "938189286_1191886416529639_6281881583121037926_n.jpg",
+      "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938189286_1191886416529639_6281881583121037926_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=jFZCW0VqD50Q7kNvwHdYVui&_nc_oc=AdoeuWQe35yRUeR-wo62tXflx_Ke923EgwpoMbyDG9bkszQh3Lu0LPqnICNISd0MU2k&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=3FKTdI0Qicr-mXBKimdB0A&_nc_ss=703ba&oh=00_AQUz1rsJhzqdpzr8ctF0lCL64XAfxt4vu4V-CCZYE1QcsQ&oe=6B1E931A"
+    }
+  },
+  {
+    "id": "B230RKJti9on",
+    "time": 1796786608,
+    "expires": 1796829808,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Yiwu  Sourcing  Agent\nPosted By: Basit Saigal\nPoster URL: https://m.facebook.com/basit.saigal.92/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/764491682264151/permalink/1494638999249412/\n\nPost Text:\nHello, I’m looking for an experienced and reliable sourcing agent based in China for a long-term business partnership.\n\nI will provide product images and specifications, and your responsibility will be to identify reliable manufacturers and wholesalers, negotiate competitive prices, and ensure consistent product quality.\n\nMy main priority is sourcing products at genuine Chinese domestic wholesale or factory prices, rather than standard Alibaba export prices, as I import and resell these products in Pakistan.\n\nI’m looking for someone with strong local market knowledge, good supplier connections, transparent communication, and excellent negotiation skills.\n\nWe can also discuss a mutually beneficial commission structure. If the pricing and quality meet my expectations, there is significant potential for regular orders and a long-term business relationship.\n\nInterested sourcing agents are welcome to contact me with their experience, location, and sourcing capabilities.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "JTTjm9AKCe",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/764491682264151/permalink/1494638999249412/"
+      },
+      {
+        "id": "lt6HoehNra",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Yiwu  Sourcing  Agent\nGroup URL: https://www.facebook.com/groups/764491682264151\nPoster Name: Basit Saigal\nPost URL: https://m.facebook.com/groups/764491682264151/permalink/1494638999249412/\n\nPost Text:\nHello, I?m looking for an experienced and reliable sourcing agent based in China for a long-term business partnership.\n\nI will provide product images and specifications, and your responsibility will be to identify reliable manufacturers and wholesalers, negotiate competitive prices, and ensure consistent product quality.\n\nMy main priority is sourcing products at genuine Chinese domestic wholesale or factory prices, rather than standard Alibaba export prices, as I import and resell these products in Pakistan.\n\nI?m looking for someone with strong local market knowledge, good supplier connections, transparent communication, and excellent negotiation skills.\n\nWe can also discuss a mutually beneficial commission structure. If the pricing and quality meet my expectations, there is significant potential for regular orders and a long-term business relationship.\n\nInterested sourcing agents are welcome to contact me with their experience, location, and sourcing capabilities."
+      }
+    ]
+  },
+  {
+    "id": "C5RBm8bz1zcg",
+    "time": 1796786823,
+    "expires": 1796830023,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Reyes Carlos\nPoster URL: https://m.facebook.com/profile.php?id=61590421864274\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1713242010509532/\n\nPost Text:\nWe are Corroding (Thailand) Co., an import distributor from Thailand. We are looking for a reliable Chinese ham sausage exporter. Please send a full set of product catalogs, FOB quotations, packaging information, minimum order quantity, delivery date, can provide certificates, and confirm whether the factory is allowed to export to Thailand. Looking forward to the long-term cooperation, thank you.🇹🇭🤝🇨🇳",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "gHbgc56zdx",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1713242010509532/"
+      },
+      {
+        "id": "Lbb2z6GtsB",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Reyes Carlos\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1713242010509532/\n\nPost Text:\nWe are Corroding (Thailand) Co., an import distributor from Thailand. We are looking for a reliable Chinese ham sausage exporter. Please send a full set of product catalogs, FOB quotations, packaging information, minimum order quantity, delivery date, can provide certificates, and confirm whether the factory is allowed to export to Thailand. Looking forward to the long-term cooperation, thank you.??????????"
+      }
+    ]
+  },
+  {
+    "id": "TPFNN78zD2vJ",
+    "time": 1796786941,
+    "expires": 1796830141,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Reyes Carlos\nPoster URL: https://m.facebook.com/profile.php?id=61590421864274\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1713242680509465/\n\nPost Text:\nWe are Corroding (Thailand) Co., an import distributor from Thailand. We are looking for a reliable Chinese ham sausage exporter. Please send a full set of product catalogs, FOB quotations, packaging information, minimum order quantity, delivery date, can provide certificates, and confirm whether the factory is allowed to export to Thailand. Looking forward to the long-term cooperation, thank you.🇹🇭🤝🇨🇳",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "xAFtLNOlJe",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1713242680509465/"
+      },
+      {
+        "id": "x0pN0eowMv",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Reyes Carlos\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1713242680509465/\n\nPost Text:\nWe are Corroding (Thailand) Co., an import distributor from Thailand. We are looking for a reliable Chinese ham sausage exporter. Please send a full set of product catalogs, FOB quotations, packaging information, minimum order quantity, delivery date, can provide certificates, and confirm whether the factory is allowed to export to Thailand. Looking forward to the long-term cooperation, thank you.??????????"
+      }
+    ]
+  }
+]
