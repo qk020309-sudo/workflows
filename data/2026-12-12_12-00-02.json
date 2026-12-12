@@ -1,0 +1,601 @@
+[
+  {
+    "id": "nWzsUvw7aPf2",
+    "time": 1797009675,
+    "expires": 1797052875,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Asad Sheikh\nPoster URL: https://m.facebook.com/profile.php?id=100052553213829\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716209450212788/\n\nPost Text:\nLooking for single piece supplier in Pakistan\nI am looking for a supplier for even single piece. New store but will be working together for long.\n\nWhatsapp: 03106719183\n\nNeed these products\n\nAdditional Images: https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/934958470_1709037617524662_8119302168261275632_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=YZkftZf0R7wQ7kNvwGPEkgX&_nc_oc=AdqpCEHb7wv-hd6vhbhbmKleZ-nfI71nTIhybuI7LB5U4JpyCCNo4kv7l_WXsuFBY1w&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=EtuI1FKN7A9jw0AVFh4yPQ&_nc_ss=703ba&oh=00_AQUcMGYusJe4DSGkw1b4igLHjC38pSMe1hMKpfoLTGhEiA&oe=6B220D37, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934051421_1709037707524653_1167566644567897037_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=qPiyrm3L4W0Q7kNvwHZRvyW&_nc_oc=AdrLOvI5GWtI3qz5d2qNWd-vKDHAbtJAjKLXBD2cOmVcdane3HBrkIUY4XQvHMY9-M4&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=EtuI1FKN7A9jw0AVFh4yPQ&_nc_ss=703ba&oh=00_AQXujKZwqXouAve_7UyHR-fRmpB6Fh8qeXbXwsrRF1a2tA&oe=6B21F94D, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932769471_1709037894191301_2112799753504016165_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=892BgT2JGN4Q7kNvwGQdgcM&_nc_oc=AdqY8f65fVLhjIt4nnFMatzbxcBlY7ipHkdZkTuSp2_ojvXgnSNASCRoVvFizBRE8Ws&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=EtuI1FKN7A9jw0AVFh4yPQ&_nc_ss=703ba&oh=00_AQVVTLyrGSBeGZ_HKGLTYsEX0sCRdcSAzMJgdGddMVeWDQ&oe=6B21F5E3, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932769492_1709038034191287_2451732519379406627_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=4T2AEr6nNP0Q7kNvwGquNDS&_nc_oc=AdqFYhSvTNwBoQ974brIpiHO2877xKsTSI-zZUyCyZr38v-0kz2lkhMKpJPfJABWRuE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=EtuI1FKN7A9jw0AVFh4yPQ&_nc_ss=703ba&oh=00_AQWEGulonimnlVcMJ8Uv1VGQHgUxKlttXJuqui5Qo_jiEw&oe=6B21EC2E, https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937459710_1709038537524570_7276562629498483390_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=JONJvxkSDVIQ7kNvwHEKnrL&_nc_oc=AdqO4-hvLaoBQKCrrVu1oKCvBjwQRS0DLCqe_ECFmcAy9P_Qdftztj_rI7FVcdY6qR8&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=EtuI1FKN7A9jw0AVFh4yPQ&_nc_ss=703ba&oh=00_AQUzko2IUedmND9WFiafbxtJJpiQLl08YXxT4PUzqb6jcw&oe=6B21F5DB",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "jLTS3pP7NR",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1716209450212788/"
+      },
+      {
+        "id": "3RaR4sqfXG",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Asad Sheikh\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716209450212788/\n\nPost Text:\nLooking for single piece supplier in Pakistan\nI am looking for a supplier for even single piece. New store but will be working together for long.\n\nWhatsapp: 03106719183\n\nNeed these products"
+      }
+    ],
+    "attachment": {
+      "name": "934958470_1709037617524662_8119302168261275632_n.jpg",
+      "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/934958470_1709037617524662_8119302168261275632_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=YZkftZf0R7wQ7kNvwGPEkgX&_nc_oc=AdqpCEHb7wv-hd6vhbhbmKleZ-nfI71nTIhybuI7LB5U4JpyCCNo4kv7l_WXsuFBY1w&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=EtuI1FKN7A9jw0AVFh4yPQ&_nc_ss=703ba&oh=00_AQUcMGYusJe4DSGkw1b4igLHjC38pSMe1hMKpfoLTGhEiA&oe=6B220D37"
+    }
+  },
+  {
+    "id": "1pwXnB6kzpNh",
+    "time": 1797015802,
+    "expires": 1797059002,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: Anonymous participant\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992247066989130/\n\nPost Text:\nHi \nLooking for reliable suppliers / dropshipping agents for personalized jewelry, shipping to France. Requirements: 316L stainless steel, gold plating thickness stated in microns, nickel/lead/cadmium test report (PDF) for the exact product, 1 piece per order (no MOQ), DDP to France (VAT and duties included), preview before production, real photos/videos of the finished product, and sample order option. Payment with buyer protection only. Please send me a private message with your proofs (material, plating thickness, test report). No quotation without proofs, please. Thank you!",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "u8yfCjhc8Z",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/992247066989130/"
+      },
+      {
+        "id": "K9VmwhRHv9",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: Anonymous participant\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992247066989130/\n\nPost Text:\nHi \nLooking for reliable suppliers / dropshipping agents for personalized jewelry, shipping to France. Requirements: 316L stainless steel, gold plating thickness stated in microns, nickel/lead/cadmium test report (PDF) for the exact product, 1 piece per order (no MOQ), DDP to France (VAT and duties included), preview before production, real photos/videos of the finished product, and sample order option. Payment with buyer protection only. Please send me a private message with your proofs (material, plating thickness, test report). No quotation without proofs, please. Thank you!"
+      }
+    ]
+  },
+  {
+    "id": "HsduOcZ83gOO",
+    "time": 1797016385,
+    "expires": 1797059585,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: Anonymous participant\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992256706988166/\n\nPost Text:\nHi\nLooking for reliable suppliers / dropshipping agents for personalized jewelry, shipping to France. Requirements: 316L stainless steel, gold plating thickness stated in microns, nickel/lead/cadmium test report (PDF) for the exact product, 1 piece per order (no MOQ), DDP to France (VAT and duties included), preview before production, real photos/videos of the finished product, and sample order option. Payment with buyer protection only. Please send me a private message with your proofs (material, plating thickness, test report). No quotation without proofs, please. Thank you!",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "VCXOZqGUKo",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/992256706988166/"
+      },
+      {
+        "id": "DL6KeI1IH5",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: Anonymous participant\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992256706988166/\n\nPost Text:\nHi\nLooking for reliable suppliers / dropshipping agents for personalized jewelry, shipping to France. Requirements: 316L stainless steel, gold plating thickness stated in microns, nickel/lead/cadmium test report (PDF) for the exact product, 1 piece per order (no MOQ), DDP to France (VAT and duties included), preview before production, real photos/videos of the finished product, and sample order option. Payment with buyer protection only. Please send me a private message with your proofs (material, plating thickness, test report). No quotation without proofs, please. Thank you!"
+      }
+    ]
+  },
+  {
+    "id": "c72KxUw9DFRl",
+    "time": 1797019628,
+    "expires": 1797062828,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Arvex Worldd\nPoster URL: https://m.facebook.com/profile.php?id=61594686763375\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716342683532798/\n\nPost Text:\nLOOKING FOR A RELIABLE BODY MASSAGE PRODUCTS SUPPLIER IN THE USA\n\nHello everyone!\n\nI am currently looking for a reliable supplier specializing in body massage products and accessories.\n\nI am interested in products such as:\n\nBody massage tools\n\nElectric massagers\n\nBack and neck massagers\n\nFoot massagers\n\nBody massage rollers\n\nOther massage and relaxation products.\n\nMy requirements are very important:\n\nShipping to customers across the United States.\n\nReasonable and fast delivery times.\n\nONE PIECE PER ORDER ONLY.\n\nNO minimum order quantity (MOQ).\n\nNo bulk purchases required.\n\nDropshipping directly to my customers.\n\nCompetitive product and shipping prices.\n\nReliable order fulfillment.\n\nIMPORTANT: I am NOT looking for a supplier who requires minimum orders or bulk purchases. I need a supplier who is willing to ship just ONE individual product per customer order.\n\nIf you can meet these requirements, please contact me with your product catalog, prices, and shipping details.\n\nI am ready to sta...",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "fP6KWasJob",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1716342683532798/"
+      },
+      {
+        "id": "OhxDQEKjJB",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Arvex Worldd\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716342683532798/\n\nPost Text:\nLOOKING FOR A RELIABLE BODY MASSAGE PRODUCTS SUPPLIER IN THE USA\n\nHello everyone!\n\nI am currently looking for a reliable supplier specializing in body massage products and accessories.\n\nI am interested in products such as:\n\nBody massage tools\n\nElectric massagers\n\nBack and neck massagers\n\nFoot massagers\n\nBody massage rollers\n\nOther massage and relaxation products.\n\nMy requirements are very important:\n\nShipping to customers across the United States.\n\nReasonable and fast delivery times.\n\nONE PIECE PER ORDER ONLY.\n\nNO minimum order quantity (MOQ).\n\nNo bulk purchases required.\n\nDropshipping directly to my customers.\n\nCompetitive product and shipping prices.\n\nReliable order fulfillment.\n\nIMPORTANT: I am NOT looking for a supplier who requires minimum orders or bulk purchases. I need a supplier who is willing to ship just ONE individual product per customer order.\n\nIf you can meet these requirements, please contact me with your product catalog, prices, and shipping details.\n\nI am ready to start working immediately and looking for a long-term partnership.\n\nThank you!"
+      }
+    ]
+  },
+  {
+    "id": "8RJA9OvrXikG",
+    "time": 1797019629,
+    "expires": 1797062829,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: Arvex Worldd\nPoster URL: https://m.facebook.com/profile.php?id=61594686763375\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992292566984580/\n\nPost Text:\nLOOKING FOR A RELIABLE BODY MASSAGE PRODUCTS SUPPLIER IN THE USA\n\nHello everyone!\n\nI am currently looking for a reliable supplier specializing in body massage products and accessories.\n\nI am interested in products such as:\n\nBody massage tools\n\nElectric massagers\n\nBack and neck massagers\n\nFoot massagers\n\nBody massage rollers\n\nOther massage and relaxation products.\n\nMy requirements are very important:\n\nShipping to customers across the United States.\n\nReasonable and fast delivery times.\n\nONE PIECE PER ORDER ONLY.\n\nNO minimum order quantity (MOQ).\n\nNo bulk purchases required.\n\nDropshipping directly to my customers.\n\nCompetitive product and shipping prices.\n\nReliable order fulfillment.\n\nIMPORTANT: I am NOT looking for a supplier who requires minimum orders or bulk purchases. I need a supplier who is willing to ship just ONE individual product per customer order.\n\nIf you can meet these requirements, please contact me with your product catalog, prices, and shipping details.\n\nI am ready to sta...",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "d93QkGvZAL",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/992292566984580/"
+      },
+      {
+        "id": "P8TgsbzbaZ",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: Arvex Worldd\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992292566984580/\n\nPost Text:\nLOOKING FOR A RELIABLE BODY MASSAGE PRODUCTS SUPPLIER IN THE USA\n\nHello everyone!\n\nI am currently looking for a reliable supplier specializing in body massage products and accessories.\n\nI am interested in products such as:\n\nBody massage tools\n\nElectric massagers\n\nBack and neck massagers\n\nFoot massagers\n\nBody massage rollers\n\nOther massage and relaxation products.\n\nMy requirements are very important:\n\nShipping to customers across the United States.\n\nReasonable and fast delivery times.\n\nONE PIECE PER ORDER ONLY.\n\nNO minimum order quantity (MOQ).\n\nNo bulk purchases required.\n\nDropshipping directly to my customers.\n\nCompetitive product and shipping prices.\n\nReliable order fulfillment.\n\nIMPORTANT: I am NOT looking for a supplier who requires minimum orders or bulk purchases. I need a supplier who is willing to ship just ONE individual product per customer order.\n\nIf you can meet these requirements, please contact me with your product catalog, prices, and shipping details.\n\nI am ready to start working immediately and looking for a long-term partnership.\n\nThank you!"
+      }
+    ]
+  },
+  {
+    "id": "fWaSWT5XfONh",
+    "time": 1797019988,
+    "expires": 1797063188,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Kevin Rossum\nPoster URL: https://m.facebook.com/ark.surivival/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716347870198946/\n\nPost Text:\n**Looking for a Chinese electronics manufacturer! 🇨🇳**\n\nHi everyone!\n\nI'm looking for a manufacturer in China who can help me produce AI-powered scientific calculators.\n\nThe idea is to modify regular scientific calculators so they can connect to Wi-Fi and use AI, such as ChatGPT, directly from the calculator.\n\nThe concept is already demonstrated, and I have a video showing exactly how the modification works.\n\nThe project involves:\n* Modifying an existing scientific calculator.\n* Adding an ESP32-S3 with Wi-Fi.\n* Integrating an AI assistant (ChatGPT).\n* Custom electronics and PCB assembly.\n\n**I'm looking to start with just ONE fully working prototype.**\n\nIf everything works well, I would like to order an initial batch of 50–100 units, with potential for larger orders.\n\nYou don't need to develop everything from scratch. I can provide the demonstration video, technical references and clear instructions.\n\nI'm looking for someone experienced with electronics, ESP32 projects and PCB assembl...",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "IKy7yHmpPI",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1716347870198946/"
+      },
+      {
+        "id": "nm045rz3f9",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Kevin Rossum\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716347870198946/\n\nPost Text:\n**Looking for a Chinese electronics manufacturer! ????**\n\nHi everyone!\n\nI'm looking for a manufacturer in China who can help me produce AI-powered scientific calculators.\n\nThe idea is to modify regular scientific calculators so they can connect to Wi-Fi and use AI, such as ChatGPT, directly from the calculator.\n\nThe concept is already demonstrated, and I have a video showing exactly how the modification works.\n\nThe project involves:\n* Modifying an existing scientific calculator.\n* Adding an ESP32-S3 with Wi-Fi.\n* Integrating an AI assistant (ChatGPT).\n* Custom electronics and PCB assembly.\n\n**I'm looking to start with just ONE fully working prototype.**\n\nIf everything works well, I would like to order an initial batch of 50?100 units, with potential for larger orders.\n\nYou don't need to develop everything from scratch. I can provide the demonstration video, technical references and clear instructions.\n\nI'm looking for someone experienced with electronics, ESP32 projects and PCB assembly.\n\nInterested or know someone who could help? Please send me a private message!\n\nThank you! ??"
+      }
+    ],
+    "attachment": {
+      "name": "934055807_1497179855690450_6761769150141911944_n.jpg",
+      "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/934055807_1497179855690450_6761769150141911944_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=P0y57NQKtZkQ7kNvwE5ZPYW&_nc_oc=AdpXaWb7hIdVklaEq47avDR80OvIPIYAkEI23TkghumpsvTLQNtU91rGzblSVwmiYUA&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=LpahtBl4a6WN6WxZnzXLUA&_nc_ss=703ba&oh=00_AQWX1O5Dkou2IL-D_qTw_vsZm3qYXrqhdgl6l-SPVP5xHw&oe=6B222E22"
+    }
+  },
+  {
+    "id": "0KGhraIoyI1y",
+    "time": 1797020101,
+    "expires": 1797063301,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: Ghulam Jeelani\nPoster URL: https://m.facebook.com/profile.php?id=61591040385796\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992298580317312/\n\nPost Text:\nHello,\nI am looking for a genuine manufacturer or direct wholesale supplier in the UK or USA for a long-term dropshipping partnership.\n\nI am interested in selling your original products without holding inventory myself.\n\nDo you offer:\n\n- Direct dropshipping to customers?\n- Fast domestic shipping?\n- Blind shipping with neutral packaging?\n- Real-time stock availability?\n- Individual order fulfillment without bulk purchasing?\n\nI am specifically looking to work directly with manufacturers or authorized brand owners, not third-party resellers.\n\nPlease share your company details, product catalogue, wholesale prices and dropshipping terms.\n\nLooking forward to your response.\n\nThank you.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "pcC7KDDOWl",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/992298580317312/"
+      },
+      {
+        "id": "R5pGiopRXU",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: Ghulam Jeelani\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992298580317312/\n\nPost Text:\nHello,\nI am looking for a genuine manufacturer or direct wholesale supplier in the UK or USA for a long-term dropshipping partnership.\n\nI am interested in selling your original products without holding inventory myself.\n\nDo you offer:\n\n- Direct dropshipping to customers?\n- Fast domestic shipping?\n- Blind shipping with neutral packaging?\n- Real-time stock availability?\n- Individual order fulfillment without bulk purchasing?\n\nI am specifically looking to work directly with manufacturers or authorized brand owners, not third-party resellers.\n\nPlease share your company details, product catalogue, wholesale prices and dropshipping terms.\n\nLooking forward to your response.\n\nThank you."
+      }
+    ],
+    "attachment": {
+      "name": "934715431_122126207109368012_2812535367222521271_n.jpg",
+      "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934715431_122126207109368012_2812535367222521271_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=VgauXScC7JcQ7kNvwFcfMNz&_nc_oc=AdoBHADLT_eseQnLX4xMbdZm7nkHnEzE6bpraWsHmsbqsSdTfYdBGLwxacdvn1xkyW4&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=ZEeuuYrEDyeewt31K7ngZw&_nc_ss=703ba&oh=00_AQVEHs9Prv3fN5LMH-IJj_oacq6dvPk1vi1DZJ3AoVi03g&oe=6B224794"
+    }
+  },
+  {
+    "id": "3Vv8RXWAXqc5",
+    "time": 1797020223,
+    "expires": 1797063423,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: Kevin Rossum\nPoster URL: https://m.facebook.com/ark.surivival/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992299513650552/\n\nPost Text:\n**Looking for a Chinese electronics manufacturer! 🇨🇳**\n\nHi everyone!\n\nI'm looking for a manufacturer in China who can help me produce AI-powered scientific calculators.\n\nThe idea is to modify regular scientific calculators so they can connect to Wi-Fi and use AI, such as ChatGPT, directly from the calculator.\n\nThe concept is already demonstrated, and I have a video showing exactly how the modification works.\n\nThe project involves:\n* Modifying an existing scientific calculator.\n* Adding an ESP32-S3 with Wi-Fi.\n* Integrating an AI assistant (ChatGPT).\n* Custom electronics and PCB assembly.\n\n**I'm looking to start with just ONE fully working prototype.**\n\nIf everything works well, I would like to order an initial batch of 50–100 units, with potential for larger orders.\n\nYou don't need to develop everything from scratch. I can provide the demonstration video, technical references and clear instructions.\n\nI'm looking for someone experienced with electronics, ESP32 projects and PCB assembl...",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "rVaQNm4Vdd",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/992299513650552/"
+      },
+      {
+        "id": "5tkTERshKo",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: Kevin Rossum\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992299513650552/\n\nPost Text:\n**Looking for a Chinese electronics manufacturer! ????**\n\nHi everyone!\n\nI'm looking for a manufacturer in China who can help me produce AI-powered scientific calculators.\n\nThe idea is to modify regular scientific calculators so they can connect to Wi-Fi and use AI, such as ChatGPT, directly from the calculator.\n\nThe concept is already demonstrated, and I have a video showing exactly how the modification works.\n\nThe project involves:\n* Modifying an existing scientific calculator.\n* Adding an ESP32-S3 with Wi-Fi.\n* Integrating an AI assistant (ChatGPT).\n* Custom electronics and PCB assembly.\n\n**I'm looking to start with just ONE fully working prototype.**\n\nIf everything works well, I would like to order an initial batch of 50?100 units, with potential for larger orders.\n\nYou don't need to develop everything from scratch. I can provide the demonstration video, technical references and clear instructions.\n\nI'm looking for someone experienced with electronics, ESP32 projects and PCB assembly.\n\nInterested or know someone who could help? Please send me a private message!\n\nThank you! ??"
+      }
+    ],
+    "attachment": {
+      "name": "934808155_1497182895690146_5364220434612396512_n.jpg",
+      "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/934808155_1497182895690146_5364220434612396512_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=Bx5PQwy-BMwQ7kNvwGK1NbI&_nc_oc=AdrWBbLC3HBwSS_NXplD6d7Zf04by9MOoRsbLHbxgjEZ8fChw4RQbVm5B0joL17SGso&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=b0xFOWsc2kqRD92W3JsDDQ&_nc_ss=703ba&oh=00_AQVDAC2TwvKdJ9mCMj1uWWC26VV-lbFviuWO9SquFfzTXg&oe=6B224468"
+    }
+  },
+  {
+    "id": "g23wxDah7pkr",
+    "time": 1797020716,
+    "expires": 1797063916,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: Aley Bl\nPoster URL: https://m.facebook.com/profile.php?id=61597588825143\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992306403649863/\n\nPost Text:\n🚨 I am looking for a reliable and highly efficient agent to handle regular orders for various products.\n\nI am open to working with an independent agent or an agent who works directly with their own suppliers.\n\nI seek to collaborate with an intermediary who is transparent regarding their pricing, fees, and the quality of the products offered.\n\nI have no interest in excessive margins or a lack of transparency. 🔔\n\nAdditional Images: https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/929220244_122094836307586294_139550079271713422_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=FB1B8YWgqr0Q7kNvwHOhACi&_nc_oc=AdrpK3u2ae0rD6vh2UuPNvI_QZNeUHHlItsYKqhWCjB5o8M50nPbNV1NCM6voZxC1XQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=o1fZBwoS3CePel0DC4SdvQ&_nc_ss=703ba&oh=00_AQVZV2SYLLw3l4DuC5GAXBoK3MqsGNqEzk1QbKwgnxp05Q&oe=6B2214FD, https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/928233168_122094836403586294_186716578691037395_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=ixceinqZV6AQ7kNvwFCV7Nf&_nc_oc=AdqbXq7jIcmy1D36CEB7j54X5tUU6Aq9FdJFQgLTOjASbWlTvqixjqwC24IvNHwQPZ8&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=o1fZBwoS3CePel0DC4SdvQ&_nc_ss=703ba&oh=00_AQVvJM58RUgIbdDmYXkMQOdMb3nNtPMQic0bZ1Xn4ctwTQ&oe=6B221B72, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/929691772_122094836319586294_5372235510881257240_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=keNO1bBYchcQ7kNvwFzg1Et&_nc_oc=AdpbTjSSjstN1bP9jb0W6toJNtZTq81A0yPFxTgr70kGUpNa4FNtGh0PkwgmPOrXLhU&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=o1fZBwoS3CePel0DC4SdvQ&_nc_ss=703ba&oh=00_AQVIXEfUDEu3l30rUAiagk9wJuQSlLtpjEFhNF2ybmq76g&oe=6B222B2D",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "f5dQf9uKrg",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/992306403649863/"
+      },
+      {
+        "id": "4Ge76aKNPr",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: Aley Bl\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992306403649863/\n\nPost Text:\n?? I am looking for a reliable and highly efficient agent to handle regular orders for various products.\n\nI am open to working with an independent agent or an agent who works directly with their own suppliers.\n\nI seek to collaborate with an intermediary who is transparent regarding their pricing, fees, and the quality of the products offered.\n\nI have no interest in excessive margins or a lack of transparency. ??"
+      }
+    ],
+    "attachment": {
+      "name": "929220244_122094836307586294_139550079271713422_n.jpg",
+      "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/929220244_122094836307586294_139550079271713422_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=FB1B8YWgqr0Q7kNvwHOhACi&_nc_oc=AdrpK3u2ae0rD6vh2UuPNvI_QZNeUHHlItsYKqhWCjB5o8M50nPbNV1NCM6voZxC1XQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=o1fZBwoS3CePel0DC4SdvQ&_nc_ss=703ba&oh=00_AQVZV2SYLLw3l4DuC5GAXBoK3MqsGNqEzk1QbKwgnxp05Q&oe=6B2214FD"
+    }
+  },
+  {
+    "id": "bskHTtMvvwdF",
+    "time": 1797021662,
+    "expires": 1797064862,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: Aley Bl\nPoster URL: https://m.facebook.com/profile.php?id=61597588825143\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992315146982322/\n\nPost Text:\n🚨 I am looking for a reliable and highly efficient agent to handle regular orders for various products.\n\nI am open to working with an independent agent or an agent who works directly with their own suppliers.\n\nI seek to collaborate with an intermediary who is transparent regarding their pricing, fees, and the quality of the products offered.\n\nI have no interest in excessive margins or a lack of transparency. 🔔\n\nAdditional Images: https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/930213183_122094859455586294_3228696868208979945_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=JLKYq7700C8Q7kNvwFbxgxl&_nc_oc=Adr8kZt6kjekg7k0lLmpRqXN5lER6aoMBGE-UAqV6n1fROTXsoDZc4kDpznojNRInVk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=0okKRVRWr5It-b6nLzmAaw&_nc_ss=703ba&oh=00_AQXEjyPWPxpjWA3m98jqr38oEtelZ6TS5kLdMcwQPUrhuA&oe=6B221F5D, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/930664277_122094859437586294_3323413133289208621_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=GHWmZwjfFPgQ7kNvwEhzuo9&_nc_oc=AdqiUUIeeP1GSr1w_U_MFa07h6yc68cXzZAt2o81Kbe3MGQKSAC_JNux8pp3kx8k3zc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=0okKRVRWr5It-b6nLzmAaw&_nc_ss=703ba&oh=00_AQV776r3fBpyCYzCzQP0oQj767r4Hz2IOo0SWqHKgd3zfw&oe=6B221A9D",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "pV7VqQmTJs",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/992315146982322/"
+      },
+      {
+        "id": "FPSX3BXlO9",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: Aley Bl\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992315146982322/\n\nPost Text:\n?? I am looking for a reliable and highly efficient agent to handle regular orders for various products.\n\nI am open to working with an independent agent or an agent who works directly with their own suppliers.\n\nI seek to collaborate with an intermediary who is transparent regarding their pricing, fees, and the quality of the products offered.\n\nI have no interest in excessive margins or a lack of transparency. ??"
+      }
+    ],
+    "attachment": {
+      "name": "930213183_122094859455586294_3228696868208979945_n.jpg",
+      "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/930213183_122094859455586294_3228696868208979945_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=JLKYq7700C8Q7kNvwFbxgxl&_nc_oc=Adr8kZt6kjekg7k0lLmpRqXN5lER6aoMBGE-UAqV6n1fROTXsoDZc4kDpznojNRInVk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=0okKRVRWr5It-b6nLzmAaw&_nc_ss=703ba&oh=00_AQXEjyPWPxpjWA3m98jqr38oEtelZ6TS5kLdMcwQPUrhuA&oe=6B221F5D"
+    }
+  },
+  {
+    "id": "hTmLtwOsFqkg",
+    "time": 1797023221,
+    "expires": 1797066421,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: Sourcing Agents\nPosted By: Youss Ecomm\nPoster URL: https://m.facebook.com/profile.php?id=61597223170808\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/sourcingagent/permalink/2998048750577752/\n\nPost Text:\nHi everyone, I run a new online shop in France and I am looking for a supplier or sourcing agent for home safes (electronic / fingerprint, fire-resistant). What I need: stock in a European warehouse (PL, DE, ES, FR), delivery to France within 7-10 days, dropshipping one piece per order, EN 14450 / EN 1047-1 certificates. Please comment with your warehouse country, models, unit price and delivery time. No payment before verification. Thank you, Youssef.K",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "nhB1UBvZxu",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/sourcingagent/permalink/2998048750577752/"
+      },
+      {
+        "id": "Q2KkQDF22l",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: Sourcing Agents\nGroup URL: https://www.facebook.com/groups/1552280151821293\nPoster Name: Youss Ecomm\nPost URL: https://m.facebook.com/groups/sourcingagent/permalink/2998048750577752/\n\nPost Text:\nHi everyone, I run a new online shop in France and I am looking for a supplier or sourcing agent for home safes (electronic / fingerprint, fire-resistant). What I need: stock in a European warehouse (PL, DE, ES, FR), delivery to France within 7-10 days, dropshipping one piece per order, EN 14450 / EN 1047-1 certificates. Please comment with your warehouse country, models, unit price and delivery time. No payment before verification. Thank you, Youssef.K"
+      }
+    ]
+  },
+  {
+    "id": "VelmjBnBhIcK",
+    "time": 1797026099,
+    "expires": 1797069299,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent/Dropshipping Agent\nPosted By: Ina Ina\nPoster URL: https://m.facebook.com/profile.php?id=100060518854816\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992359230311247/\n\nPost Text:\nLOOKING FOR A RELIABLE PRIVATE SUPPLIER – PET NICHE 🐶🐱\nHello everyone!\n\nI’m based in Belgium and currently looking for a reliable private supplier for a long-term dropshipping partnership.\n\nI’m specifically interested in the pet niche. I’m looking for high-quality, problem-solving products that pet owners genuinely need and that make their everyday lives easier.\n\nMy requirements:\n\n• Unbranded, high-quality pet products\n\n• Competitive prices\n\n• No minimum order quantity (MOQ)\n\n• Fast and reliable shipping to Europe\n\n• European warehouse preferred\n\n• Valid tracking numbers and commercial invoices\n\n• Shipping under my business identity in compliance with Amazon FBM dropshipping policies\n\n• EU product safety compliance\n\n• Good communication and reliable customer support\n\nI’m serious about building a sustainable, long-term business and looking for a trustworthy supplier who is willing to grow with me.\n\nIf you meet these requirements, please send me a private message with your product cata...",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "7EC9as7Bcm",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/608624722018035/permalink/992359230311247/"
+      },
+      {
+        "id": "V5NDUAdaEt",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent/Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/608624722018035\nPoster Name: Ina Ina\nPost URL: https://m.facebook.com/groups/608624722018035/permalink/992359230311247/\n\nPost Text:\nLOOKING FOR A RELIABLE PRIVATE SUPPLIER ? PET NICHE ????\nHello everyone!\n\nI?m based in Belgium and currently looking for a reliable private supplier for a long-term dropshipping partnership.\n\nI?m specifically interested in the pet niche. I?m looking for high-quality, problem-solving products that pet owners genuinely need and that make their everyday lives easier.\n\nMy requirements:\n\n? Unbranded, high-quality pet products\n\n? Competitive prices\n\n? No minimum order quantity (MOQ)\n\n? Fast and reliable shipping to Europe\n\n? European warehouse preferred\n\n? Valid tracking numbers and commercial invoices\n\n? Shipping under my business identity in compliance with Amazon FBM dropshipping policies\n\n? EU product safety compliance\n\n? Good communication and reliable customer support\n\nI?m serious about building a sustainable, long-term business and looking for a trustworthy supplier who is willing to grow with me.\n\nIf you meet these requirements, please send me a private message with your product catalogue, prices and shipping times.\n\nThank you!"
+      }
+    ]
+  },
+  {
+    "id": "ZRKwqAvo0qAx",
+    "time": 1797027304,
+    "expires": 1797070504,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: HappyCorgi1872\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716434026856997/\n\nPost Text:\nLooking for branded jewelry ($1-$5 USD per piece) and reasonable shipping to the U.S.\n\nWhatsApp: +12568475036 \n\nPlease send catalog, pricing, and shipping rates or I won’t respond. Thanks!",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "tr45sMavo4",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1716434026856997/"
+      },
+      {
+        "id": "zlneh7FFeL",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: HappyCorgi1872\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716434026856997/\n\nPost Text:\nLooking for branded jewelry ($1-$5 USD per piece) and reasonable shipping to the U.S.\n\nWhatsApp: +12568475036 \n\nPlease send catalog, pricing, and shipping rates or I won?t respond. Thanks!"
+      }
+    ]
+  },
+  {
+    "id": "YqKJ4KzPOJ8u",
+    "time": 1797029095,
+    "expires": 1797072295,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Karol Grzona\nPoster URL: https://m.facebook.com/karol.grzona/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716458646854535/\n\nPost Text:\nI am looking for a company that produces leggings sets from 15 sets Each Model ❤️",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "2zzgtp3gqZ",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1716458646854535/"
+      },
+      {
+        "id": "iK0D9ToOZh",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Karol Grzona\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716458646854535/\n\nPost Text:\nI am looking for a company that produces leggings sets from 15 sets Each Model ??"
+      }
+    ]
+  },
+  {
+    "id": "GUPxnlCAP4fy",
+    "time": 1797030780,
+    "expires": 1797073980,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Jesse CN\nPoster URL: https://m.facebook.com/profile.php?id=100037927930878\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716478653519201/\n\nPost Text:\nLooking for suppliers in China?\nSend me a product photo.\nI'll find them for you.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "hC8IjQlQqa",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1716478653519201/"
+      },
+      {
+        "id": "ZEx4gtVYMY",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Jesse CN\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716478653519201/\n\nPost Text:\nLooking for suppliers in China?\nSend me a product photo.\nI'll find them for you."
+      }
+    ]
+  },
+  {
+    "id": "SnzFE6a02NKH",
+    "time": 1797030781,
+    "expires": 1797073981,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Anonymous participant\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716479306852469/\n\nPost Text:\nLooking for an experienced sourcing agent in China specialising in oral care product development and manufacturing.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "ELmoJzWOi4",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1716479306852469/"
+      },
+      {
+        "id": "727rJj7aHN",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Anonymous participant\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716479306852469/\n\nPost Text:\nLooking for an experienced sourcing agent in China specialising in oral care product development and manufacturing."
+      }
+    ]
+  },
+  {
+    "id": "DEDszKYXGCzJ",
+    "time": 1797034865,
+    "expires": 1797078065,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Anonymous participant\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716522726848127/\n\nPost Text:\nlooking for experienced cargo and agents in china only verified agent contact me",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "Kq3eWMG7WX",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1716522726848127/"
+      },
+      {
+        "id": "8RVQldH31H",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Anonymous participant\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716522726848127/\n\nPost Text:\nlooking for experienced cargo and agents in china only verified agent contact me"
+      }
+    ]
+  },
+  {
+    "id": "eFiQXLEDvmU1",
+    "time": 1797035227,
+    "expires": 1797078427,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Regan Reed\nPoster URL: https://m.facebook.com/ReganVReed/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716525713514495/\n\nPost Text:\nISO Kevin&Coco cases 12 24 30 count\nISO Kevin&Coco vendor! \n\nI need a vendor that I can get cases from (12/24/30 count) of cosmetic items! (Make up, lotion, perfume, etc.) \n\nI also need cases of earrings, random jewelry, hair clips, keychains, coin purses, and stationary!",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "yXtZHi5USg",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1716525713514495/"
+      },
+      {
+        "id": "q49oEssJ74",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Regan Reed\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716525713514495/\n\nPost Text:\nISO Kevin&Coco cases 12 24 30 count\nISO Kevin&Coco vendor! \n\nI need a vendor that I can get cases from (12/24/30 count) of cosmetic items! (Make up, lotion, perfume, etc.) \n\nI also need cases of earrings, random jewelry, hair clips, keychains, coin purses, and stationary!"
+      }
+    ]
+  },
+  {
+    "id": "5C5Kz9Pli3ee",
+    "time": 1797036536,
+    "expires": 1797079736,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Pool Hub\nPoster URL: https://m.facebook.com/profile.php?id=100085764094127\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716540233513043/\n\nPost Text:\nNeed swimming pool accessories sourcing agent in Shenzhen\nLooking for an experienced sourcing agent in China specialising in swimming pool accessories development and manufacturing.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "498oqUTeyO",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1716540233513043/"
+      },
+      {
+        "id": "y3v5aFMFJh",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Pool Hub\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716540233513043/\n\nPost Text:\nNeed swimming pool accessories sourcing agent in Shenzhen\nLooking for an experienced sourcing agent in China specialising in swimming pool accessories development and manufacturing."
+      }
+    ]
+  },
+  {
+    "id": "9SHa2qC7UvcV",
+    "time": 1797037258,
+    "expires": 1797080458,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: Dropshipping Agent\nPosted By: Driss Jouan Adjabi\nPoster URL: https://m.facebook.com/profile.php?id=61592524802990\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1472944424366219/\n\nPost Text:\n🚀 Looking for a reliable private dropshipping agent – Long-term partnership\nHello everyone!\n\nMy business partner and I are currently developing an e-commerce brand targeting the Spanish market, specializing in children’s sleep and comfort products.\n\nOur store is already live, we are running paid advertising, and we have started receiving orders. We are working on an ambitious long-term project and aim to significantly increase our daily order volume.\n\nWe are looking for a professional and reliable private agent who can support us throughout our growth.\n\nOur requirements:\n\n* Competitive product and shipping prices.\n\n* Fast and reliable shipping to Spain.\n\n* High-quality products and quality control.\n\n* Shopify integration and order fulfillment.\n\n* Automatic tracking number updates.\n\n* Competitive shipping rates for multiple products in the same package.\n\n* Custom packaging and branding opportunities in the future.\n\n* Responsive communication and reliable customer service.\n\nWe are curre...",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "89CtRYAEUB",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/578609290466408/permalink/1472944424366219/"
+      },
+      {
+        "id": "n0akyvEAnZ",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/578609290466408\nPoster Name: Driss Jouan Adjabi\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1472944424366219/\n\nPost Text:\n?? Looking for a reliable private dropshipping agent ? Long-term partnership\nHello everyone!\n\nMy business partner and I are currently developing an e-commerce brand targeting the Spanish market, specializing in children?s sleep and comfort products.\n\nOur store is already live, we are running paid advertising, and we have started receiving orders. We are working on an ambitious long-term project and aim to significantly increase our daily order volume.\n\nWe are looking for a professional and reliable private agent who can support us throughout our growth.\n\nOur requirements:\n\n* Competitive product and shipping prices.\n\n* Fast and reliable shipping to Spain.\n\n* High-quality products and quality control.\n\n* Shopify integration and order fulfillment.\n\n* Automatic tracking number updates.\n\n* Competitive shipping rates for multiple products in the same package.\n\n* Custom packaging and branding opportunities in the future.\n\n* Responsive communication and reliable customer service.\n\nWe are currently comparing several suppliers and would like to receive competitive quotations for our main product and its accessories.\n\nWe are not simply looking for the cheapest supplier, but for a reliable business partner with whom we can build a strong, long-term relationship.\n\nIf you are interested, please contact me privately with information about your services, shipping times, payment methods and experience.\n\nThank you!"
+      }
+    ]
+  },
+  {
+    "id": "CtE3AY2k3FV2",
+    "time": 1797037259,
+    "expires": 1797080459,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: Dropshipping Agent\nPosted By: Sa Ra\nPoster URL: https://m.facebook.com/profile.php?id=61590450956254\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1473097394350922/\n\nPost Text:\nCertified baby products supplier needed for export\nHello,\n\nI’m looking for a reliable and certified supplier or manufacturer specializing in baby and children’s products, particularly:\n\n- Baby-led weaning (BLW) products and feeding accessories.\n\n- Baby and kids’ drinking cups and bottles.\n\n- Baby and children’s clothing.\n\nI’m interested in working with a certified manufacturer who can provide high-quality, safe products that meet international safety standards, preferably with export experience.\n\nPlease share your product catalog, certifications, MOQ, pricing, and customization/private labeling options.\n\nLooking forward to hearing from you. Thank you!",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "qerRmIcBMG",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/578609290466408/permalink/1473097394350922/"
+      },
+      {
+        "id": "EY5MTEsgZR",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/578609290466408\nPoster Name: Sa Ra\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1473097394350922/\n\nPost Text:\nCertified baby products supplier needed for export\nHello,\n\nI?m looking for a reliable and certified supplier or manufacturer specializing in baby and children?s products, particularly:\n\n- Baby-led weaning (BLW) products and feeding accessories.\n\n- Baby and kids? drinking cups and bottles.\n\n- Baby and children?s clothing.\n\nI?m interested in working with a certified manufacturer who can provide high-quality, safe products that meet international safety standards, preferably with export experience.\n\nPlease share your product catalog, certifications, MOQ, pricing, and customization/private labeling options.\n\nLooking forward to hearing from you. Thank you!"
+      }
+    ]
+  },
+  {
+    "id": "xk6f3n0H2YAn",
+    "time": 1797037857,
+    "expires": 1797081057,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: UnforgettableNarwhal4605\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716555916844808/\n\nPost Text:\nLooking for Direct Chinese Forwarder who will Ship Sensitive A, B and Special Goods from China to Davao City, CDO, Cebu and Luzon Visayas.\n\nMust have a warehouse in the Philippines \nand can issue Receipt.\n\nI don’t want to talk to an Agent .\n\nComment your firms",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "mAdqH5MAQo",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1716555916844808/"
+      },
+      {
+        "id": "jOCCtceg8C",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: UnforgettableNarwhal4605\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716555916844808/\n\nPost Text:\nLooking for Direct Chinese Forwarder who will Ship Sensitive A, B and Special Goods from China to Davao City, CDO, Cebu and Luzon Visayas.\n\nMust have a warehouse in the Philippines \nand can issue Receipt.\n\nI don?t want to talk to an Agent .\n\nComment your firms"
+      }
+    ]
+  },
+  {
+    "id": "gkylHlJE0cwj",
+    "time": 1797042776,
+    "expires": 1797085976,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Ab Houston\nPoster URL: https://m.facebook.com/padora.a/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716614380172295/\n\nPost Text:\n**🔎 LOOKING FOR: Direct Suppliers / Sourcing Agents (Small MOQ, Amazon US)**\n\nI'm looking for factories or agents with **small MOQs (100–500 pcs), good prices and solid quality.**\n\n**Categories:**\n🍳 Kitchen tools\n🏠 Home storage and organization\n🔧 Tools and home improvement\n🐾 Pet supplies\n🛁 Bath accessories\n💡 Smart home and lighting\n📱 Electronics accessories\n🌿 Indoor garden\n\n**Must have:** OEM/private label, Amazon FBA-ready packaging, samples available, DDP or FOB quote. Electronics need FCC certification; rechargeable items need MSDS + UN38.3 (battery shipping documents).\n\n📲 Please send me a message or your whatsapp# for the full product list.\n\nFactories preferred. Serious offers only. 🙏",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "LqjlxNAmbU",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1716614380172295/"
+      },
+      {
+        "id": "kTwXbJ2wCC",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Ab Houston\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1716614380172295/\n\nPost Text:\n**?? LOOKING FOR: Direct Suppliers / Sourcing Agents (Small MOQ, Amazon US)**\n\nI'm looking for factories or agents with **small MOQs (100?500 pcs), good prices and solid quality.**\n\n**Categories:**\n?? Kitchen tools\n?? Home storage and organization\n?? Tools and home improvement\n?? Pet supplies\n?? Bath accessories\n?? Smart home and lighting\n?? Electronics accessories\n?? Indoor garden\n\n**Must have:** OEM/private label, Amazon FBA-ready packaging, samples available, DDP or FOB quote. Electronics need FCC certification; rechargeable items need MSDS + UN38.3 (battery shipping documents).\n\n?? Please send me a message or your whatsapp# for the full product list.\n\nFactories preferred. Serious offers only. ??"
+      }
+    ]
+  }
+]
