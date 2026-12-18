@@ -1,0 +1,289 @@
+[
+  {
+    "id": "q3gvSFs0FxUy",
+    "time": 1797526034,
+    "expires": 1797569234,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China dropshipping supplier\nPosted By: Giliam Camocardi\nPoster URL: https://m.facebook.com/giliam.camocardi/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/chinadropshippingsuppliers/permalink/1872600587217544/\n\nPost Text:\nLOOKING FOR DROPSHIPPING SUPPLIER / AGENT (Germany, EU)\n\nProducts:\n\n1) 3D sleep mask with velcro strap (3D inside, eye cups), see photo\n\n2) Pillowcase 40x80 cm, hidden zip\n\n3) Hair bonnet (with and without long ties)\n\n4) Silicone earplugs\n\nWe need DROPSHIPPING: 1 piece per order, shipped to our customers in Germany, DDP (you pay duty and VAT), tracking, 5-10 days.\n\nPlease quote each material you have, price per piece delivered to Germany:\n\nA) 19 momme mulberry silk (100%)\n\nB) Cupro (Bemberg)\n\nC) Tencel / Lyocell\n\nD) Polyester satin\n\nPlease send by DM: which materials you have, price for 1 / 10 / 50 pcs, colors (photo), real photos or videos, OEKO-TEX if you have it. No stock buying, we are in test phase. Thank you!\n\nPhotos are reference only. Please send REAL photos/videos of your products.\n\nAdditional Images: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933370479_2389619908544882_5231375659160861734_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=Yz7O_8Xf480Q7kNvwENZ5So&_nc_oc=AdrZ-Uw2sHzvfikctW10XdrgAIK36cBjmELw_Nn8s-H3Ca1QkItFsoVtAFFRNMQyYpU&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=z8g9hzhrqu9ef1xDxlsjZA&_nc_ss=703ba&oh=00_AQW71z1wlIfY3TSzKR_3Pq6Pw1xICUjZGfXVZOxSNsip8w&oe=6B29F596, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935866512_2389619921878214_8431853450485104598_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=zCiafjnYgM8Q7kNvwFIU0wF&_nc_oc=Adp7medXr4sS5DSrGlP-G1RvlZ8odiGFTEsHLMfx5__rarvfTxxogFllCKAT6AbBKPo&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=z8g9hzhrqu9ef1xDxlsjZA&_nc_ss=703ba&oh=00_AQXk7FHDT6rrf8nGAb8e6L9wHyK5hLhu5b_akYnBCKiuPA&oe=6B29F440, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/934800702_2389619941878212_1936960251189779371_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=NB_TDvN6-qMQ7kNvwErJGTm&_nc_oc=AdolftFD1aIXyNsv_FcOR8c-mpwycUnansGjt_oq0Nrp4W3SRoQjqFvTWOKgiulj24Y&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=z8g9hzhrqu9ef1xDxlsjZA&_nc_ss=703ba&oh=00_AQUvKD4EIU-IAsUpkIxrVH4YmAjRYEjnpaOh9JrggOqeGg&oe=6B29FB5F, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935866500_2389619978544875_2521185191030410006_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=rfDx6fa-LMwQ7kNvwGehFF0&_nc_oc=Ado9aL3-mBk81Tq8twkyNWbGxq_ARPHSCERbcuIFMFqH6dj-xWWmSLFn4IiqjroJpPo&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=z8g9hzhrqu9ef1xDxlsjZA&_nc_ss=703ba&oh=00_AQURudMlywfbhfF5hKO-yLIlRaAuT5Rqbf9tupJnjFYy9A&oe=6B29D3B7",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "JJT0kx2nSL",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/chinadropshippingsuppliers/permalink/1872600587217544/"
+      },
+      {
+        "id": "KUK97tIaxt",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China dropshipping supplier\nGroup URL: https://www.facebook.com/groups/601856217625327\nPoster Name: Giliam Camocardi\nPost URL: https://m.facebook.com/groups/chinadropshippingsuppliers/permalink/1872600587217544/\n\nPost Text:\nLOOKING FOR DROPSHIPPING SUPPLIER / AGENT (Germany, EU)\n\nProducts:\n\n1) 3D sleep mask with velcro strap (3D inside, eye cups), see photo\n\n2) Pillowcase 40x80 cm, hidden zip\n\n3) Hair bonnet (with and without long ties)\n\n4) Silicone earplugs\n\nWe need DROPSHIPPING: 1 piece per order, shipped to our customers in Germany, DDP (you pay duty and VAT), tracking, 5-10 days.\n\nPlease quote each material you have, price per piece delivered to Germany:\n\nA) 19 momme mulberry silk (100%)\n\nB) Cupro (Bemberg)\n\nC) Tencel / Lyocell\n\nD) Polyester satin\n\nPlease send by DM: which materials you have, price for 1 / 10 / 50 pcs, colors (photo), real photos or videos, OEKO-TEX if you have it. No stock buying, we are in test phase. Thank you!\n\nPhotos are reference only. Please send REAL photos/videos of your products."
+      }
+    ],
+    "attachment": {
+      "name": "933370479_2389619908544882_5231375659160861734_n.jpg",
+      "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933370479_2389619908544882_5231375659160861734_n.jpg?stp=cp0_dst-jpg_e48_fr_q65_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=Yz7O_8Xf480Q7kNvwENZ5So&_nc_oc=AdrZ-Uw2sHzvfikctW10XdrgAIK36cBjmELw_Nn8s-H3Ca1QkItFsoVtAFFRNMQyYpU&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=z8g9hzhrqu9ef1xDxlsjZA&_nc_ss=703ba&oh=00_AQW71z1wlIfY3TSzKR_3Pq6Pw1xICUjZGfXVZOxSNsip8w&oe=6B29F596"
+    }
+  },
+  {
+    "id": "Cr9Xhf6qDeFK",
+    "time": 1797534440,
+    "expires": 1797577640,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Jorge Montoya\nPoster URL: https://m.facebook.com/jorge.montoya.79025/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1722965689537164/\n\nPost Text:\nTexas buyer seeking Putian sneaker sourcing agent\nHi everyone! I’m based in USA 🇺🇸 and looking for a sourcing agent who specializes in sneakers and has direct relationships with footwear factories. I’d like to start with samples and a small trial order. If the quality and communication are good, I’m interested in placing repeat orders.\n\nI’m looking for someone who can verify factories, negotiate minimum order quantities, inspect the shoes and packaging before shipment, and coordinate shipping.\n\nIf you’re interested, please DM me with your location, examples of footwear projects you’ve handled, the smallest order you can support, and how you charge for sourcing and inspections. Experience with factories in Putian or other footwear manufacturing areas is a plus.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "oLzHymzdES",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1722965689537164/"
+      },
+      {
+        "id": "4RogRMhL4e",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Jorge Montoya\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1722965689537164/\n\nPost Text:\nTexas buyer seeking Putian sneaker sourcing agent\nHi everyone! I?m based in USA ???? and looking for a sourcing agent who specializes in sneakers and has direct relationships with footwear factories. I?d like to start with samples and a small trial order. If the quality and communication are good, I?m interested in placing repeat orders.\n\nI?m looking for someone who can verify factories, negotiate minimum order quantities, inspect the shoes and packaging before shipment, and coordinate shipping.\n\nIf you?re interested, please DM me with your location, examples of footwear projects you?ve handled, the smallest order you can support, and how you charge for sourcing and inspections. Experience with factories in Putian or other footwear manufacturing areas is a plus."
+      }
+    ]
+  },
+  {
+    "id": "IdoXG6nsmdlq",
+    "time": 1797538519,
+    "expires": 1797581719,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Трандафиловић Милан\nPoster URL: https://m.facebook.com/milan.trandafilovic.73/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1723011912865875/\n\nPost Text:\nDear Suppliers,\nI am looking for a reliable supplier of AAA+ quality branded clothing (replica designer brands). The supplier must be based in China.\n\nPlease read the following requirements carefully:\n\n1. Fast shipping – Delivery times must be short.\n\n2. Competitive prices – We already work with a supplier who offers very good prices, so your prices must be equally competitive or better.\n\n3. Free first order/sample – We expect the first items to be provided free of charge so we can personally inspect and evaluate the quality.\n\n4. Fast communication – We expect quick responses and professional communication.\n\nPlease contact us only if you can meet all of these requirements. We are interested in building a long-term business relationship, but only with suppliers who can offer these conditions.\n\nThank you.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "qXg2DuZylG",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1723011912865875/"
+      },
+      {
+        "id": "kB5qF2d2ko",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: ????????????? ?????\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1723011912865875/\n\nPost Text:\nDear Suppliers,\nI am looking for a reliable supplier of AAA+ quality branded clothing (replica designer brands). The supplier must be based in China.\n\nPlease read the following requirements carefully:\n\n1. Fast shipping ? Delivery times must be short.\n\n2. Competitive prices ? We already work with a supplier who offers very good prices, so your prices must be equally competitive or better.\n\n3. Free first order/sample ? We expect the first items to be provided free of charge so we can personally inspect and evaluate the quality.\n\n4. Fast communication ? We expect quick responses and professional communication.\n\nPlease contact us only if you can meet all of these requirements. We are interested in building a long-term business relationship, but only with suppliers who can offer these conditions.\n\nThank you."
+      }
+    ]
+  },
+  {
+    "id": "az7pSOGQgW8i",
+    "time": 1797540312,
+    "expires": 1797583512,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Marek Fedeczko\nPoster URL: https://m.facebook.com/profile.php?id=100072585579554\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1723030776197322/\n\nPost Text:\nHi everyone! I’m looking for a reliable supplier who can source this exact belt.\nProduct link: https://a.aliexpress.com/_EwAVWiA\n\nMy requirements:\n\n* Target price: 50 PLN (approx. $13 USD) per unit, including shipping, customs duties and all other fees.\n* Delivery to Poland within 7–10 days or faster.\n* Metal buckle, not plastic.\n* Dropshipping fulfillment with individual tracking numbers.\n* Low MOQ.\n\nI would like to order 3 units initially to test the product quality. If everything goes well, I’m planning regular wholesale orders and long-term cooperation.\n\nIf you can source this exact product, please send me a private message with your price, delivery time and real product photos or videos.\n\nThank you!",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "p2L955fe5w",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1723030776197322/"
+      },
+      {
+        "id": "9J1OcBGyEN",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Marek Fedeczko\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1723030776197322/\n\nPost Text:\nHi everyone! I?m looking for a reliable supplier who can source this exact belt.\nProduct link: https://a.aliexpress.com/_EwAVWiA\n\nMy requirements:\n\n* Target price: 50 PLN (approx. $13 USD) per unit, including shipping, customs duties and all other fees.\n* Delivery to Poland within 7?10 days or faster.\n* Metal buckle, not plastic.\n* Dropshipping fulfillment with individual tracking numbers.\n* Low MOQ.\n\nI would like to order 3 units initially to test the product quality. If everything goes well, I?m planning regular wholesale orders and long-term cooperation.\n\nIf you can source this exact product, please send me a private message with your price, delivery time and real product photos or videos.\n\nThank you!"
+      }
+    ]
+  },
+  {
+    "id": "aT7REXnrD3Ke",
+    "time": 1797548004,
+    "expires": 1797591204,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Ahmet Dikbayır\nPoster URL: https://m.facebook.com/profile.php?id=100000490596178\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1723110842855982/\n\nPost Text:\nHi everybody,\nI am looking for 3d print objects. Is there any one who can help to me?",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "kR8yMqwc2T",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1723110842855982/"
+      },
+      {
+        "id": "z8DyBxvggd",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Ahmet Dikbay?r\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1723110842855982/\n\nPost Text:\nHi everybody,\nI am looking for 3d print objects. Is there any one who can help to me?"
+      }
+    ]
+  },
+  {
+    "id": "A5MfS893939M",
+    "time": 1797550519,
+    "expires": 1797593719,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: Dropshipping Agent\nPosted By: Devoe Marklein\nPoster URL: https://m.facebook.com/profile.php?id=61591327450861\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1479217127072282/\n\nPost Text:\nLooking for a Reliable Dropshipping Agent!\nHi everyone,\n\nI’m currently looking for a reliable dropshipping agent who can source the following two pet hair removal products:\n\n1. Pet Hair Removal Glove – The black grooming/removal glove shown in the attached picture.\n\n2. Reusable Pet Hair Remover Roller – The white roller shown in the attached picture.\n\nI’m looking for an agent who can provide:\n\n* Competitive product prices.\n\n* Fast and reliable shipping across Europe.\n\n* High-quality product photos and videos.\n\n* Product sourcing and order fulfillment.\n\n* Reliable communication and long-term cooperation.\n\nIf you have access to these exact products or can source them, please contact me with your product prices, shipping costs and delivery times.\n\nI’m looking for a long-term partnership.\n\nThank you!\n\nAdditional Images: https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/934355558_122137775511377581_5926652824469866932_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=6o_lHuwZqy4Q7kNvwF9WJV2&_nc_oc=Adp_oGfAQ_TYT-u_OctZR-InQaOxep7bIml49Emo7QXqYoLTvSKjyzqeegMYWYACL6U&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=elCQ1-7Q84sXmKwwUK0RCw&_nc_ss=703ba&oh=00_AQVhO8iLnBVZuDNuPUj1RZc9qwTbstyfmLndoTEiBOBdsA&oe=6B2A2E7D, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/932420328_122137775499377581_3321521763536403048_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=3KUW2X0JvUUQ7kNvwE4kPgR&_nc_oc=AdpNgtGVwPEuMYj4M4jidZAbeImc-qOEo-zUCRSAVXHQexU6r_fOxmW8_N4X0PoY814&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=elCQ1-7Q84sXmKwwUK0RCw&_nc_ss=703ba&oh=00_AQWZCajCIG88PHzkbZfUpvHy61NQ1zufa-UPMCNaMz86Dw&oe=6B2A5AD5",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "hKvBNTeEBr",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/578609290466408/permalink/1479217127072282/"
+      },
+      {
+        "id": "OHZ7mZGVBU",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/578609290466408\nPoster Name: Devoe Marklein\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1479217127072282/\n\nPost Text:\nLooking for a Reliable Dropshipping Agent!\nHi everyone,\n\nI?m currently looking for a reliable dropshipping agent who can source the following two pet hair removal products:\n\n1. Pet Hair Removal Glove ? The black grooming/removal glove shown in the attached picture.\n\n2. Reusable Pet Hair Remover Roller ? The white roller shown in the attached picture.\n\nI?m looking for an agent who can provide:\n\n* Competitive product prices.\n\n* Fast and reliable shipping across Europe.\n\n* High-quality product photos and videos.\n\n* Product sourcing and order fulfillment.\n\n* Reliable communication and long-term cooperation.\n\nIf you have access to these exact products or can source them, please contact me with your product prices, shipping costs and delivery times.\n\nI?m looking for a long-term partnership.\n\nThank you!"
+      }
+    ],
+    "attachment": {
+      "name": "934355558_122137775511377581_5926652824469866932_n.jpg",
+      "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/934355558_122137775511377581_5926652824469866932_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=6o_lHuwZqy4Q7kNvwF9WJV2&_nc_oc=Adp_oGfAQ_TYT-u_OctZR-InQaOxep7bIml49Emo7QXqYoLTvSKjyzqeegMYWYACL6U&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=elCQ1-7Q84sXmKwwUK0RCw&_nc_ss=703ba&oh=00_AQVhO8iLnBVZuDNuPUj1RZc9qwTbstyfmLndoTEiBOBdsA&oe=6B2A2E7D"
+    }
+  },
+  {
+    "id": "VrrTec8AFpAp",
+    "time": 1797555086,
+    "expires": 1797598286,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: Sourcing Agents\nPosted By: Poulito Sne\nPoster URL: https://m.facebook.com/profile.php?id=61560852075008\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/sourcingagent/permalink/3005540086495285/\n\nPost Text:\nLooking for a Reliable Sourcing Agent – Long-Term Partnership\n\nI am looking for a professional and reliable sourcing agent in China for my e-commerce business targeting the UK market.\n\nMy requirements:\n\n* Very competitive product and shipping prices.\n\n* Direct sourcing from 1688.\n\n* High-quality products and strict quality control.\n\n* Fast and reliable shipping to the UK.\n\n* Fast communication and daily order processing.\n\n* Ability to handle increasing order volumes.\n\n* Reliable tracking numbers.\n\nI am looking for a serious, long-term business partner who can support our growth and help us scale.\n\nIf you meet these requirements, please contact me directly on WhatsApp.\n\n📲 WhatsApp: +33 7 52 03 62 46",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "U24FqcpE1W",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/sourcingagent/permalink/3005540086495285/"
+      },
+      {
+        "id": "E63HkeZYcH",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: Sourcing Agents\nGroup URL: https://www.facebook.com/groups/1552280151821293\nPoster Name: Poulito Sne\nPost URL: https://m.facebook.com/groups/sourcingagent/permalink/3005540086495285/\n\nPost Text:\nLooking for a Reliable Sourcing Agent ? Long-Term Partnership\n\nI am looking for a professional and reliable sourcing agent in China for my e-commerce business targeting the UK market.\n\nMy requirements:\n\n* Very competitive product and shipping prices.\n\n* Direct sourcing from 1688.\n\n* High-quality products and strict quality control.\n\n* Fast and reliable shipping to the UK.\n\n* Fast communication and daily order processing.\n\n* Ability to handle increasing order volumes.\n\n* Reliable tracking numbers.\n\nI am looking for a serious, long-term business partner who can support our growth and help us scale.\n\nIf you meet these requirements, please contact me directly on WhatsApp.\n\n?? WhatsApp: +33 7 52 03 62 46"
+      }
+    ]
+  },
+  {
+    "id": "DUyNBQXfjkvE",
+    "time": 1797558320,
+    "expires": 1797601520,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Henedino Berdon\nPoster URL: https://m.facebook.com/henedinoberdon02/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1723217182845348/\n\nPost Text:\nLooking for a Reliable China Sourcing Partner\n\nWe’re looking to connect with an experienced China-based sourcing agent for product sourcing, supplier coordination, quality control, and fulfillment.\n\nWe’re interested in building a reliable, long-term partnership with someone who values clear communication, competitive pricing, and consistent service.\n\nIf you’re experienced in this field, feel free to reach out with your company profile and details. Looking forward to connecting!",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "BHIoeX4Fci",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1723217182845348/"
+      },
+      {
+        "id": "bjWxu0al5I",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Henedino Berdon\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1723217182845348/\n\nPost Text:\nLooking for a Reliable China Sourcing Partner\n\nWe?re looking to connect with an experienced China-based sourcing agent for product sourcing, supplier coordination, quality control, and fulfillment.\n\nWe?re interested in building a reliable, long-term partnership with someone who values clear communication, competitive pricing, and consistent service.\n\nIf you?re experienced in this field, feel free to reach out with your company profile and details. Looking forward to connecting!"
+      }
+    ]
+  },
+  {
+    "id": "HTFHZuj6rsN6",
+    "time": 1797558576,
+    "expires": 1797601776,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: Dropshipping Agent\nPosted By: Luca Kowalcyzk\nPoster URL: https://m.facebook.com/profile.php?id=61590200587036\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1415494716777857/\n\nPost Text:\nI'm looking for a supplier for the following product: 5-in-1 cordless pet hair grooming vacuum with interchangeable heads (steel claw comb, thinning comb, hair-absorbing comb, needle comb, long nozzle / furniture & crevice tool).\n\nCould you send me your best quote? I need:\n\n • Unit price (and price breaks by quantity)\n • Shipping cost to Italy\n • Delivery time to Italy: within 5–8 days\n • Stock availability and lead time\n\nI already sell 10+ orders per day, so I'm looking for a very competitive price and a supplier who can scale with me.\n\nPlease contact me directly on WhatsApp: +39 3287394029\n\nThank you! 🙏\n\nAdditional Images: https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/845506964_122130299925340019_2014037451125338675_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=CJEUa5b_brQQ7kNvwHqziQ0&_nc_oc=Adqr_sIak2E1LhLtlhwWX8bOt5lGlGyLrK4AXsD8QRk6ge6riVuRAjkmQDhKLr_crR0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=dW-gsdg6jtD9E7qAS07P8A&_nc_ss=703ba&oh=00_AQVCwfvsZh-GrrDMdDYlvbZrPJsWQpkk1iknwuLWJRuCYg&oe=6B2A6201, https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/845506965_122130299955340019_2719862541676344297_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=Cyx-MU7_urUQ7kNvwFcwczK&_nc_oc=Adpk7TdGZH7LLo1eE8gSDKsj8CDavn41zCFbP2b2INxDZdH02lvK1F4E7NZf9swu6FQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=dW-gsdg6jtD9E7qAS07P8A&_nc_ss=703ba&oh=00_AQVdjlsI71S8A8DcoNeI2Su-CBSgPXWG7QQF2qSVbh44fg&oe=6B2A62F5, https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/843980819_122130300003340019_147919080038483144_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=6oXv_TqAAVEQ7kNvwFRTbk7&_nc_oc=AdpQpbxz5cba_yAjAyNV3DEN0SBZRy0m37T4qyR2y7W_V6JIzyPUtZdJHXqaH3OGL_A&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=dW-gsdg6jtD9E7qAS07P8A&_nc_ss=703ba&oh=00_AQUkkamS1Zxy0bX2l0Nzk9eoTwKCtBRQnRvnXvGuV3Apww&oe=6B2A65D0, https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/843768881_122130300021340019_5500456678353732279_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=Xgj3XtwJQtoQ7kNvwHlht4m&_nc_oc=AdrOGvfRly6rKAOIGxtjv16qUvixic8tAUuPANvA-qbisd8m8qmPsXzP_2wVfsDnOGM&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=dW-gsdg6jtD9E7qAS07P8A&_nc_ss=703ba&oh=00_AQVYQ7UFOCY6DtfvQuV0EGMplQpgAdf5fsucLnEPPJTmwA&oe=6B2A7E7F",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "4bBziyBftA",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/578609290466408/permalink/1415494716777857/"
+      },
+      {
+        "id": "gdaYs3Tf9G",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/578609290466408\nPoster Name: Luca Kowalcyzk\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1415494716777857/\n\nPost Text:\nI'm looking for a supplier for the following product: 5-in-1 cordless pet hair grooming vacuum with interchangeable heads (steel claw comb, thinning comb, hair-absorbing comb, needle comb, long nozzle / furniture & crevice tool).\n\nCould you send me your best quote? I need:\n\n ? Unit price (and price breaks by quantity)\n ? Shipping cost to Italy\n ? Delivery time to Italy: within 5?8 days\n ? Stock availability and lead time\n\nI already sell 10+ orders per day, so I'm looking for a very competitive price and a supplier who can scale with me.\n\nPlease contact me directly on WhatsApp: +39 3287394029\n\nThank you! ??"
+      }
+    ],
+    "attachment": {
+      "name": "845506964_122130299925340019_2014037451125338675_n.jpg",
+      "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/845506964_122130299925340019_2014037451125338675_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=CJEUa5b_brQQ7kNvwHqziQ0&_nc_oc=Adqr_sIak2E1LhLtlhwWX8bOt5lGlGyLrK4AXsD8QRk6ge6riVuRAjkmQDhKLr_crR0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=dW-gsdg6jtD9E7qAS07P8A&_nc_ss=703ba&oh=00_AQVCwfvsZh-GrrDMdDYlvbZrPJsWQpkk1iknwuLWJRuCYg&oe=6B2A6201"
+    }
+  },
+  {
+    "id": "Ehx9e0Bu7NCS",
+    "time": 1797564193,
+    "expires": 1797607393,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Azhar Ud Din\nPoster URL: https://m.facebook.com/azhar.ud.din.650174/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1723285639505169/\n\nPost Text:\nLooking for agent \nRuian city factory inspection service needed near only RUIAN CITY\n\nOnly serious people contact\n\nWhatsApp number 03452626237",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "hSuNSMLvbA",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1723285639505169/"
+      },
+      {
+        "id": "b0K1h6RAxU",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Azhar Ud Din\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1723285639505169/\n\nPost Text:\nLooking for agent \nRuian city factory inspection service needed near only RUIAN CITY\n\nOnly serious people contact\n\nWhatsApp number 03452626237"
+      }
+    ]
+  },
+  {
+    "id": "M5V3aJ8lVXkt",
+    "time": 1797565165,
+    "expires": 1797608365,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Prince Choott\nPoster URL: https://m.facebook.com/ppp.chootz1/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1723296632837403/\n\nPost Text:\nLooking for someone from china who can help me find cheap authentic watches SEIKO brand.\n\nWhatsapp me +639951617922",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "26DJKkOp7w",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1723296632837403/"
+      },
+      {
+        "id": "YMiAXc4mym",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Prince Choott\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1723296632837403/\n\nPost Text:\nLooking for someone from china who can help me find cheap authentic watches SEIKO brand.\n\nWhatsapp me +639951617922"
+      }
+    ]
+  }
+]
