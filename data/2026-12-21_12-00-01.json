@@ -1,0 +1,310 @@
+[
+  {
+    "id": "G4KqwtOH4fDX",
+    "time": 1797783919,
+    "expires": 1797827119,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Fakhar Jutt\nPoster URL: https://m.facebook.com/Fakhirali81/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726033745897025/\n\nPost Text:\nAssalam-o-Alaikum, experts aur masters!\nKindly guide kar dein ke is picture mein jo tracksuit laga hai, yeh konsa fabric hai aur isko local market mein kya bolte hain? Yeh regular cotton fleece nahi lag raha, iski fall aur stiffness kaafi structured aur thick hai (shayed scuba, neoprene, ya double-knit spacer fabric ho?).\n\nAgar kisi bhai ko is fabric ka exact naam pata hai aur yeh Sialkot mein kahan se milega (ya kisi supplier/market ka reference ho), toh please lazmi share karein. Shukriya!\n\nAdditional Images: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938464158_1821759135725047_4154560513545136238_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=s_xLlBrBn0oQ7kNvwHxJbGJ&_nc_oc=AdoGi-2bgQUJ3Uv5n1K59Gc2AFHhFvYF1FpJufFCR2pcBz9-VjD8SP10L3klnP2t6cY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=8l7drW198wJPeWuHO1OsZw&_nc_ss=703ba&oh=00_AQXZ2zbwZYdVOgxZWDly2rBtMDg73BnkgRiKf2kOTqmg9Q&oe=6B2DEAF7, https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/970628533_1821759242391703_5463995788051294938_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=nuJgQ-BvyA0Q7kNvwFRALZP&_nc_oc=Ado9_cpqCdeKRV3z39wSpAsB78iw6uwZw_D84c7qDEHz3WAlkFRMkshz-yTCn5Wlpvg&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=8l7drW198wJPeWuHO1OsZw&_nc_ss=703ba&oh=00_AQUXiwfX9vHhAIV5UJcVgPcZ_Oa6oSvmMn1S5KDwHugHXg&oe=6B2DD531, https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/974995567_1821759315725029_4222407422160508267_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=j3YSJfdYIr4Q7kNvwF21tZY&_nc_oc=Adql0nW9jdwUeSrKacrn44xboPj9BKYkBdCBqIBgsp_MpgtH-0O5RH4wgsnz0UCx2kI&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=8l7drW198wJPeWuHO1OsZw&_nc_ss=703ba&oh=00_AQVkvT2qgoCAMlnhiZDqsafGg5baRhbSCVBj6l8UpVxSlQ&oe=6B2DC016",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "GE9HTMnXyE",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1726033745897025/"
+      },
+      {
+        "id": "TyP8yYM1gy",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Fakhar Jutt\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726033745897025/\n\nPost Text:\nAssalam-o-Alaikum, experts aur masters!\nKindly guide kar dein ke is picture mein jo tracksuit laga hai, yeh konsa fabric hai aur isko local market mein kya bolte hain? Yeh regular cotton fleece nahi lag raha, iski fall aur stiffness kaafi structured aur thick hai (shayed scuba, neoprene, ya double-knit spacer fabric ho?).\n\nAgar kisi bhai ko is fabric ka exact naam pata hai aur yeh Sialkot mein kahan se milega (ya kisi supplier/market ka reference ho), toh please lazmi share karein. Shukriya!"
+      }
+    ],
+    "attachment": {
+      "name": "938464158_1821759135725047_4154560513545136238_n.jpg",
+      "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938464158_1821759135725047_4154560513545136238_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=s_xLlBrBn0oQ7kNvwHxJbGJ&_nc_oc=AdoGi-2bgQUJ3Uv5n1K59Gc2AFHhFvYF1FpJufFCR2pcBz9-VjD8SP10L3klnP2t6cY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=8l7drW198wJPeWuHO1OsZw&_nc_ss=703ba&oh=00_AQXZ2zbwZYdVOgxZWDly2rBtMDg73BnkgRiKf2kOTqmg9Q&oe=6B2DEAF7"
+    }
+  },
+  {
+    "id": "aX7u9tG7SSCP",
+    "time": 1797786319,
+    "expires": 1797829519,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Asim Thakkar\nPoster URL: https://m.facebook.com/asim.thakkar/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726064619227271/\n\nPost Text:\nWe need a sourcing agent EXPERIENCED in LIGHTING PRODUCTS for U.S. distributors.\nPlease DM a link to your WhatsApp.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "Yb1zf3N89p",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1726064619227271/"
+      },
+      {
+        "id": "F9M6Y9jB6O",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Asim Thakkar\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726064619227271/\n\nPost Text:\nWe need a sourcing agent EXPERIENCED in LIGHTING PRODUCTS for U.S. distributors.\nPlease DM a link to your WhatsApp."
+      }
+    ]
+  },
+  {
+    "id": "3zJeAWXOVJlj",
+    "time": 1797787511,
+    "expires": 1797830711,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: DropShipping\nPosted By: Anonymous participant\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/dropshippinghow/permalink/3629976017151857/\n\nPost Text:\nI need product Hunter Uk market only serious person contact",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "Iiq5Igpoe6",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/dropshippinghow/permalink/3629976017151857/"
+      },
+      {
+        "id": "9HJ9M5Lxuo",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: DropShipping\nGroup URL: https://www.facebook.com/groups/427708887378602\nPoster Name: Anonymous participant\nPost URL: https://m.facebook.com/groups/dropshippinghow/permalink/3629976017151857/\n\nPost Text:\nI need product Hunter Uk market only serious person contact"
+      }
+    ]
+  },
+  {
+    "id": "lFRfRMxbq96T",
+    "time": 1797788120,
+    "expires": 1797831320,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: 贵州小黑\nPoster URL: https://m.facebook.com/profile.php?id=61595253523425\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726090305891369/\n\nPost Text:\nWANT TO BUY\nI am looking for reliable suppliers for the following items:\n \n1. Braun ThermoScan 7 ear thermometer, new in original box, with English packaging.\n\n2. Oral-B Pure Clean charcoal infused replacement brush heads (2 pcs per pack), compatible with most Oral‑B handles, exclude Pulsonic & iO.\n \nPlease send me:\n✅ Unit price\n✅ MOQ\n✅ Stock availability\n✅ Shipping cost to my country\n \nOnly genuine / good quality products, no fakes.\nSerious suppliers, message me directly with your price list.\nWhatsApp: +8613765779617\n\nAdditional Images: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938277464_122127236307508450_8331382412360893728_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=MSDvbQv5dCIQ7kNvwGl1dI3&_nc_oc=Adq-0p4H_BHCGQ6hxWRurDEQgABsD9R0NYLKskBuYNtp8aN7sDAdD0YM8naRfZnYfrM&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=Mt5MN_EC6TyU256iUntlwA&_nc_ss=703ba&oh=00_AQUBTIVblr-GVLjquvM9DLHcxeHEm5ef9Z7vkKB-KVBKuw&oe=6B2DFFF3, https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938832789_122127236319508450_3317473638720663576_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=C0HUm7Ni2MQQ7kNvwFom664&_nc_oc=Adq1HVlASQn8c0Fos-eu21acCu5-ke1gD4pb-uMS6XdITWy84iRrQhMe1K_FA0uUf7U&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=Mt5MN_EC6TyU256iUntlwA&_nc_ss=703ba&oh=00_AQVFf4enn54LQ2QrJGAcggMEqNcc7AD4QEMPp4OPqter7Q&oe=6B2DE499",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "37dVfxstdD",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1726090305891369/"
+      },
+      {
+        "id": "fWZKkDpf4v",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: ????\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726090305891369/\n\nPost Text:\nWANT TO BUY\nI am looking for reliable suppliers for the following items:\n \n1. Braun ThermoScan 7 ear thermometer, new in original box, with English packaging.\n\n2. Oral-B Pure Clean charcoal infused replacement brush heads (2 pcs per pack), compatible with most Oral?B handles, exclude Pulsonic & iO.\n \nPlease send me:\n? Unit price\n? MOQ\n? Stock availability\n? Shipping cost to my country\n \nOnly genuine / good quality products, no fakes.\nSerious suppliers, message me directly with your price list.\nWhatsApp: +8613765779617"
+      }
+    ],
+    "attachment": {
+      "name": "938277464_122127236307508450_8331382412360893728_n.jpg",
+      "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938277464_122127236307508450_8331382412360893728_n.jpg?stp=cp0_dst-jpg_e48_q65_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=MSDvbQv5dCIQ7kNvwGl1dI3&_nc_oc=Adq-0p4H_BHCGQ6hxWRurDEQgABsD9R0NYLKskBuYNtp8aN7sDAdD0YM8naRfZnYfrM&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=Mt5MN_EC6TyU256iUntlwA&_nc_ss=703ba&oh=00_AQUBTIVblr-GVLjquvM9DLHcxeHEm5ef9Z7vkKB-KVBKuw&oe=6B2DFFF3"
+    }
+  },
+  {
+    "id": "PlTEdCYujJci",
+    "time": 1797795198,
+    "expires": 1797838398,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Kim Morata\nPoster URL: https://m.facebook.com/profile.php?id=100088749859468\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726178105882589/\n\nPost Text:\nHello, I am looking for a reliable and professional freight forwarder to handle a test order as well as my future dropshipping orders for my customers and my personal inventory in France. I purchase liquid and powder cosmetics, etc., from suppliers of well-known brands such as Charlotte Tilbury, Dior, and Huda Beauty. I am looking for someone who can deliver quickly. Thank you in advance. \n🇫🇷🇫🇷🇫🇷\n您好，我正在寻找一家可靠且专业的货运代理公司，负责处理一笔试单以及我今后发往法国客户和个人库存的代发货订单。我从Charlotte Tilbury、Dior和Huda Beauty等知名品牌供应商处采购液体和粉状化妆品等产品。希望找到能快速发货的合作伙伴，先谢过。",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "gqAj4AKtHH",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1726178105882589/"
+      },
+      {
+        "id": "oBmZhSZs0K",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Kim Morata\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726178105882589/\n\nPost Text:\nHello, I am looking for a reliable and professional freight forwarder to handle a test order as well as my future dropshipping orders for my customers and my personal inventory in France. I purchase liquid and powder cosmetics, etc., from suppliers of well-known brands such as Charlotte Tilbury, Dior, and Huda Beauty. I am looking for someone who can deliver quickly. Thank you in advance. \n????????????\n????????????????????????????????????????????????????????Charlotte Tilbury?Dior?Huda Beauty??????????????????????????????????????????"
+      }
+    ]
+  },
+  {
+    "id": "pLEzasICjNnl",
+    "time": 1797796987,
+    "expires": 1797840187,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Omar Omar\nPoster URL: https://m.facebook.com/profile.php?id=100075140531374\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726198289213904/\n\nPost Text:\nHello everyone, I am looking for a clothing supplier. I purchase both at retail and wholesale, depending on prices, the time of year, and other factors. I will be placing frequent orders—2 to 3 times per week—with each order ranging from €200 to €600. The supplier I am looking for must offer high quality at low prices. Thanks, everyone!",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "0NtqMPBBZE",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1726198289213904/"
+      },
+      {
+        "id": "0dys46Ly2p",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Omar Omar\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726198289213904/\n\nPost Text:\nHello everyone, I am looking for a clothing supplier. I purchase both at retail and wholesale, depending on prices, the time of year, and other factors. I will be placing frequent orders?2 to 3 times per week?with each order ranging from ?200 to ?600. The supplier I am looking for must offer high quality at low prices. Thanks, everyone!"
+      }
+    ]
+  },
+  {
+    "id": "rILdDxPuJg0B",
+    "time": 1797805502,
+    "expires": 1797848702,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Alfredo Rotondini\nPoster URL: https://m.facebook.com/profile.php?id=61577375104285\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726282879205445/\n\nPost Text:\nHey im searching a supplier for clothes shoes and accesoories to ship in italy in 5-7 days and payment with paypal",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "SjfG89Pyq7",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1726282879205445/"
+      },
+      {
+        "id": "80Fy1YQ1b2",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Alfredo Rotondini\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726282879205445/\n\nPost Text:\nHey im searching a supplier for clothes shoes and accesoories to ship in italy in 5-7 days and payment with paypal"
+      }
+    ]
+  },
+  {
+    "id": "nc0XihYQcAvT",
+    "time": 1797806122,
+    "expires": 1797849322,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Mze_\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726288532538213/\n\nPost Text:\nI am looking for blank, unassembled slide sandals similar to the TriDri TR702 model.\n\nMy requirements are:\n\n• Comfortable, high-quality EVA outsole.\n• Separate, flat upper strap suitable for DTF heat transfer printing.\n• Mechanical strap attachment system, without glue or Velcro.\n• Assembly tool included or available separately.\n• Strong and durable attachment system.\n• EU sizes 35 to 48.\n• No logo, OEM/private label.\n\nReference assembly video:\nhttps://www.youtube.com/watch?v=PUiI8pjB6_U\n\nReference printing video:\nhttps://www.youtube.com/watch?v=XMKV5GLekE4\n\nPlease provide:\n\n• Unit price for 1, 50, 100, 250, and 500 pairs.\n• MOQ per size and colour.\n• Sample cost.\n• EXW and DDP shipping prices to France. By plane, train and boat.\n• Strap material and recommended heat press settings.\n• Photos and videos of your assembly system.\n• Available durability and strap pull-out test reports.\n\nPLEASE RESPOND ME TO WHATSAPP : +33 7 58 68 36 00\n\nThank you.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "UPMYuIn2ak",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1726288532538213/"
+      },
+      {
+        "id": "xrSk4wRmXi",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Mze_\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726288532538213/\n\nPost Text:\nI am looking for blank, unassembled slide sandals similar to the TriDri TR702 model.\n\nMy requirements are:\n\n? Comfortable, high-quality EVA outsole.\n? Separate, flat upper strap suitable for DTF heat transfer printing.\n? Mechanical strap attachment system, without glue or Velcro.\n? Assembly tool included or available separately.\n? Strong and durable attachment system.\n? EU sizes 35 to 48.\n? No logo, OEM/private label.\n\nReference assembly video:\nhttps://www.youtube.com/watch?v=PUiI8pjB6_U\n\nReference printing video:\nhttps://www.youtube.com/watch?v=XMKV5GLekE4\n\nPlease provide:\n\n? Unit price for 1, 50, 100, 250, and 500 pairs.\n? MOQ per size and colour.\n? Sample cost.\n? EXW and DDP shipping prices to France. By plane, train and boat.\n? Strap material and recommended heat press settings.\n? Photos and videos of your assembly system.\n? Available durability and strap pull-out test reports.\n\nPLEASE RESPOND ME TO WHATSAPP : +33 7 58 68 36 00\n\nThank you."
+      }
+    ]
+  },
+  {
+    "id": "GEZvlHV48sfB",
+    "time": 1797806124,
+    "expires": 1797849324,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Mze_\nPoster URL: N/A\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726289135871486/\n\nPost Text:\nI am looking for blank, unassembled slide sandals similar to the TriDri TR702 model.\n\nMy requirements are:\n\n• Comfortable, high-quality EVA outsole.\n• Separate, flat upper strap suitable for DTF heat transfer printing.\n• Mechanical strap attachment system, without glue or Velcro.\n• Assembly tool included or available separately.\n• Strong and durable attachment system.\n• EU sizes 35 to 48.\n• No logo, OEM/private label.\n\nReference assembly video:\nhttps://www.youtube.com/watch?v=PUiI8pjB6_U\n\nReference printing video:\nhttps://www.youtube.com/watch?v=XMKV5GLekE4\n\nPlease provide:\n\n• Unit price for 1, 50, 100, 250, and 500 pairs.\n• MOQ per size and colour.\n• Sample cost.\n• EXW and DDP shipping prices to France. By plane, train and boat.\n• Strap material and recommended heat press settings.\n• Photos and videos of your assembly system.\n• Available durability and strap pull-out test reports.\n\nPLEASE RESPOND ME TO WHATSAPP : +33 7 58 68 36 00\n\nThank you.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "5zQJYZu4mr",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1726289135871486/"
+      },
+      {
+        "id": "BtyOprqgNt",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Mze_\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726289135871486/\n\nPost Text:\nI am looking for blank, unassembled slide sandals similar to the TriDri TR702 model.\n\nMy requirements are:\n\n? Comfortable, high-quality EVA outsole.\n? Separate, flat upper strap suitable for DTF heat transfer printing.\n? Mechanical strap attachment system, without glue or Velcro.\n? Assembly tool included or available separately.\n? Strong and durable attachment system.\n? EU sizes 35 to 48.\n? No logo, OEM/private label.\n\nReference assembly video:\nhttps://www.youtube.com/watch?v=PUiI8pjB6_U\n\nReference printing video:\nhttps://www.youtube.com/watch?v=XMKV5GLekE4\n\nPlease provide:\n\n? Unit price for 1, 50, 100, 250, and 500 pairs.\n? MOQ per size and colour.\n? Sample cost.\n? EXW and DDP shipping prices to France. By plane, train and boat.\n? Strap material and recommended heat press settings.\n? Photos and videos of your assembly system.\n? Available durability and strap pull-out test reports.\n\nPLEASE RESPOND ME TO WHATSAPP : +33 7 58 68 36 00\n\nThank you."
+      }
+    ]
+  },
+  {
+    "id": "jwpoCcpQLuwo",
+    "time": 1797810188,
+    "expires": 1797853388,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Abdul Mueid\nPoster URL: https://m.facebook.com/mueid.zahid.5/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726329609200772/\n\nPost Text:\nLooking for sourcing agent which can help me source all kind of jellycats for my dropshipping orders",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "ffhgDlwBlW",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1726329609200772/"
+      },
+      {
+        "id": "xnwXYzfEoP",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Abdul Mueid\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726329609200772/\n\nPost Text:\nLooking for sourcing agent which can help me source all kind of jellycats for my dropshipping orders"
+      }
+    ]
+  },
+  {
+    "id": "4FyRQbHQyHLn",
+    "time": 1797815713,
+    "expires": 1797858913,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Sofie Mine\nPoster URL: https://m.facebook.com/tayan.foreever051514/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726383589195374/\n\nPost Text:\nhi I'm from the Philippines looking for supplier of shein thank you😊",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "eOUZDZyODp",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1726383589195374/"
+      },
+      {
+        "id": "94ulljDVvz",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Sofie Mine\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726383589195374/\n\nPost Text:\nhi I'm from the Philippines looking for supplier of shein thank you??"
+      }
+    ]
+  },
+  {
+    "id": "0MQ60YN7E2Vg",
+    "time": 1797815824,
+    "expires": 1797859024,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nPosted By: Sofie Mine\nPoster URL: https://m.facebook.com/tayan.foreever051514/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726384762528590/\n\nPost Text:\nI'm looking for clothing supplier plss help me I'm from Philippines",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "Jxbjx7b26s",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/1300471158453288/permalink/1726384762528590/"
+      },
+      {
+        "id": "kf39RDARPR",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: China Sourcing Agent & Suppliers & Wholesalers | Shenzhen/Yiwu/Guangzhou\nGroup URL: https://www.facebook.com/groups/1300471158453288\nPoster Name: Sofie Mine\nPost URL: https://m.facebook.com/groups/1300471158453288/permalink/1726384762528590/\n\nPost Text:\nI'm looking for clothing supplier plss help me I'm from Philippines"
+      }
+    ]
+  }
+]
