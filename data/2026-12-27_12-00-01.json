@@ -1,0 +1,27 @@
+[
+  {
+    "id": "RBqFEq1g1mVO",
+    "time": 1798343590,
+    "expires": 1798386790,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: Dropshipping Suppliers USA UK Australia\nPosted By: Hunnain Ahmed Ansari\nPoster URL: https://m.facebook.com/hunnainahmedansari/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/dropshippingsuppliersuk/permalink/1604809367711106/\n\nPost Text:\n🇨🇳 Looking for a China-based Supplier / Fulfillment Partner\nI’m looking for a reliable Chinese supplier who can fulfill my USA orders.\n\n📦 USA Shipping\n\n🚚 Reliable Tracking\n\n💰 Competitive Pricing\n\n🤝 Long-term Partnership\n\nPlease DM me with your product catalog, pricing, shipping times, and fulfillment process.",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "brZGs4zhyu",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/dropshippingsuppliersuk/permalink/1604809367711106/"
+      },
+      {
+        "id": "nxEAcSDC1g",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: Dropshipping Suppliers USA UK Australia\nGroup URL: https://www.facebook.com/groups/639808757544510\nPoster Name: Hunnain Ahmed Ansari\nPost URL: https://m.facebook.com/groups/dropshippingsuppliersuk/permalink/1604809367711106/\n\nPost Text:\n???? Looking for a China-based Supplier / Fulfillment Partner\nI?m looking for a reliable Chinese supplier who can fulfill my USA orders.\n\n?? USA Shipping\n\n?? Reliable Tracking\n\n?? Competitive Pricing\n\n?? Long-term Partnership\n\nPlease DM me with your product catalog, pricing, shipping times, and fulfillment process."
+      }
+    ]
+  }
+]
