@@ -1,0 +1,52 @@
+[
+  {
+    "id": "146IvKub4TkB",
+    "time": 1798391710,
+    "expires": 1798434910,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: Sourcing Agents\nPosted By: Tom Dambach\nPoster URL: https://m.facebook.com/tom.dambach.33/\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/sourcingagent/permalink/3017601141955846/\n\nPost Text:\nLooking for a reliable sourcing agent 🇨🇳 → 🇪🇺\nI run several Shopify stores selling home furniture and decor to customers in France and Europe. I'm looking for a long-term sourcing agent to work with.\n\nWhat I need:\n\n✅ Finding suppliers from photos and dimensions\n\n✅ Quality check before shipping\n\n✅ Neutral packaging, no invoice in the box\n\n✅ Fast shipping to France (EU warehouse is a big plus)\n\nI'll start with a test order, then scale with regular orders across my stores.\n\nIf you're interested, comment or send me a DM with your services, fees and shipping times to France. Thanks!",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "irA6KzkXAU",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/sourcingagent/permalink/3017601141955846/"
+      },
+      {
+        "id": "bIPQv5c9Ga",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: Sourcing Agents\nGroup URL: https://www.facebook.com/groups/1552280151821293\nPoster Name: Tom Dambach\nPost URL: https://m.facebook.com/groups/sourcingagent/permalink/3017601141955846/\n\nPost Text:\nLooking for a reliable sourcing agent ???? ? ????\nI run several Shopify stores selling home furniture and decor to customers in France and Europe. I'm looking for a long-term sourcing agent to work with.\n\nWhat I need:\n\n? Finding suppliers from photos and dimensions\n\n? Quality check before shipping\n\n? Neutral packaging, no invoice in the box\n\n? Fast shipping to France (EU warehouse is a big plus)\n\nI'll start with a test order, then scale with regular orders across my stores.\n\nIf you're interested, comment or send me a DM with your services, fees and shipping times to France. Thanks!"
+      }
+    ]
+  },
+  {
+    "id": "Tum6sFOkLgJL",
+    "time": 1798416542,
+    "expires": 1798459742,
+    "event": "message",
+    "topic": "judy-alerts",
+    "message": "🟢 New FB Post Detected 🟢\n\nGroup: Dropshipping Agent\nPosted By: Youss Majani\nPoster URL: https://m.facebook.com/profile.php?id=61555024118364\nPost Type: regular_post\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1471578447836150/\n\nPost Text:\n🔎 Looking for an agent who can ship from Europe\n\nHi everyone! I run an online store in France 🇫🇷 selling children's furniture (rotating bookshelves, toy storage, kids bookcases).\n\nShipping these products from China is too slow and too expensive for me, so I'm looking for someone who can ship from a warehouse in Europe, one by one to my customers in France, with tracking.\n\nI already have daily sales, so I'm looking for a serious long-term partner.\n\nIf you can help, send me a DM 🙏",
+    "priority": 5,
+    "actions": [
+      {
+        "id": "o1vQxj7QhP",
+        "action": "view",
+        "label": "Open",
+        "clear": false,
+        "url": "https://m.facebook.com/groups/578609290466408/permalink/1471578447836150/"
+      },
+      {
+        "id": "yLiYwNLx7Z",
+        "action": "copy",
+        "label": "Copy post",
+        "clear": false,
+        "value": "Groups Watcher\nGroup Name: Dropshipping Agent\nGroup URL: https://www.facebook.com/groups/578609290466408\nPoster Name: Youss Majani\nPost URL: https://m.facebook.com/groups/578609290466408/permalink/1471578447836150/\n\nPost Text:\n?? Looking for an agent who can ship from Europe\n\nHi everyone! I run an online store in France ???? selling children's furniture (rotating bookshelves, toy storage, kids bookcases).\n\nShipping these products from China is too slow and too expensive for me, so I'm looking for someone who can ship from a warehouse in Europe, one by one to my customers in France, with tracking.\n\nI already have daily sales, so I'm looking for a serious long-term partner.\n\nIf you can help, send me a DM ??"
+      }
+    ]
+  }
+]
